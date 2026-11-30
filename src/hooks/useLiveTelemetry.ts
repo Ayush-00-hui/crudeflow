@@ -100,7 +100,9 @@ export function useLiveTelemetry(options: LiveTelemetryOptions = {}) {
         const snap = res.data;
         if (snap.commodities?.length) setCommodities(snap.commodities);
         if (snap.vessels?.length) setVessels(snap.vessels);
-        if (snap.alerts?.length) setAlerts(snap.alerts);
+        if (snap.alerts?.length) {
+          setAlerts(snap.alerts.map((a) => ({ ...a, timestamp: new Date(a.timestamp) })));
+        }
         if (typeof snap.globalRiskScore === 'number') setGlobalRiskScore(snap.globalRiskScore);
         setUseLive(true);
       })
@@ -143,7 +145,8 @@ export function useLiveTelemetry(options: LiveTelemetryOptions = {}) {
   const handleAlertNew = useCallback((payload: unknown) => {
     const data = payload as { alert: Alert };
     if (data?.alert) {
-      setAlerts((prev) => [data.alert, ...prev.slice(0, 24)]);
+      const normalized = { ...data.alert, timestamp: new Date(data.alert.timestamp) };
+      setAlerts((prev) => [normalized, ...prev.slice(0, 24)]);
     }
   }, []);
 

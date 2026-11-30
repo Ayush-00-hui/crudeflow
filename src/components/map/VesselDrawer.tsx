@@ -3,12 +3,13 @@
 // ============================================================
 
 import { useState, useEffect } from 'react';
-import { X, Navigation, Package, MapPin, AlertTriangle, Clock, Gauge, BrainCircuit } from 'lucide-react';
+import { X, Navigation, Package, MapPin, AlertTriangle, Clock, Gauge, BrainCircuit, Box } from 'lucide-react';
 import type { Vessel } from '../../types';
 import { StatusBadge } from '../ui/StatusBadge';
 import { ConfidenceBar } from '../ui/ConfidenceBar';
 import { formatSpeed, formatEta, formatCargo } from '../../utils/formatters';
 import { mlClient } from '../../services/mlClient';
+import { useAppStore } from '../../stores/useAppStore';
 
 interface VesselDrawerProps {
   vessel: Vessel | null;
@@ -24,6 +25,7 @@ const aisTypeLabel = {
 
 export function VesselDrawer({ vessel, onClose }: VesselDrawerProps) {
   const [mlData, setMlData] = useState<any | null>(null);
+  const openVesselInspection = useAppStore((s) => s.openVesselInspection);
 
   useEffect(() => {
     if (!vessel) {
@@ -55,12 +57,22 @@ export function VesselDrawer({ vessel, onClose }: VesselDrawerProps) {
               {vessel.flagEmoji} {vessel.flag} · {vessel.imo}
             </div>
           </div>
-          <button
-            onClick={onClose}
-            className="p-1 hover:bg-white/10 rounded transition-colors text-zinc-500 hover:text-white"
-          >
-            <X size={14} />
-          </button>
+          <div className="flex items-center gap-1">
+            <button
+              onClick={() => openVesselInspection(vessel.imo)}
+              title="Open 3D Tanker Inspection"
+              className="flex items-center gap-1 px-2 py-1 rounded bg-[#101B2D] border border-[#203247] hover:border-[#38BDF8] text-[9px] font-mono text-[#38BDF8] transition-colors"
+            >
+              <Box size={11} />
+              <span>3D</span>
+            </button>
+            <button
+              onClick={onClose}
+              className="p-1 hover:bg-white/10 rounded transition-colors text-zinc-500 hover:text-white"
+            >
+              <X size={14} />
+            </button>
+          </div>
         </div>
 
         {/* AIS Flags */}

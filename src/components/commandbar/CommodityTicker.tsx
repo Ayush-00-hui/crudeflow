@@ -14,32 +14,36 @@ interface CommodityTickerProps {
 function TickerItem({ commodity }: { commodity: CommodityPrice }) {
   const isUp = commodity.changePct > 0;
   const isDown = commodity.changePct < 0;
-  const color = isUp ? '#10b981' : isDown ? '#ef4444' : '#6b7280';
+  const color = isUp ? '#22C55E' : isDown ? '#EF4444' : '#94A3B8';
   const TrendIcon = isUp ? TrendingUp : isDown ? TrendingDown : Minus;
 
   return (
-    <div className="flex items-center gap-3 px-4 py-1.5 border-r border-white/5 shrink-0 hover:bg-white/5 transition-colors cursor-default">
-      <div className="flex flex-col min-w-[90px]">
-        <span className="text-[9px] font-mono tracking-widest text-zinc-500 uppercase">{commodity.label}</span>
+    <div className="flex items-center gap-3 px-4 py-1.5 border-r border-[#203247] shrink-0 hover:bg-[#101B2D]/70 transition-colors cursor-default">
+      <div className="flex flex-col min-w-[92px]">
+        <span className="text-[9px] font-mono tracking-widest text-[#94A3B8] uppercase">
+          {commodity.label}
+        </span>
         <div className="flex items-center gap-1.5 mt-0.5">
-          <span className="text-sm font-mono font-bold text-white">
+          <span className="text-xs font-mono font-bold text-[#E2E8F0] tabular-nums">
             {commodity.id === 'bdti'
               ? commodity.price.toFixed(0)
               : formatPrice(commodity.price)}
-            <span className="text-[9px] text-zinc-500 font-normal">{commodity.unit}</span>
+            <span className="text-[9px] text-[#94A3B8] font-normal ml-0.5">
+              {commodity.unit}
+            </span>
           </span>
         </div>
         <div className="flex items-center gap-0.5 mt-0.5">
           <TrendIcon size={9} style={{ color }} />
-          <span className="text-[10px] font-mono font-semibold" style={{ color }}>
+          <span className="text-[10px] font-mono font-semibold tabular-nums" style={{ color }}>
             {formatPct(commodity.changePct)}
           </span>
         </div>
       </div>
       <Sparkline
         data={commodity.history}
-        width={56}
-        height={22}
+        width={54}
+        height={20}
         trend={commodity.trend}
       />
     </div>
@@ -47,13 +51,12 @@ function TickerItem({ commodity }: { commodity: CommodityPrice }) {
 }
 
 export function CommodityTicker({ commodities }: CommodityTickerProps) {
-  // Duplicate for seamless scroll loop
   const doubled = [...commodities, ...commodities];
 
   return (
-    <div className="relative overflow-hidden flex-1 max-w-[700px]">
-      <div className="absolute left-0 top-0 bottom-0 w-8 bg-gradient-to-r from-black to-transparent z-10 pointer-events-none" />
-      <div className="absolute right-0 top-0 bottom-0 w-8 bg-gradient-to-l from-black to-transparent z-10 pointer-events-none" />
+    <div className="relative overflow-hidden flex-1 min-w-0">
+      <div className="absolute left-0 top-0 bottom-0 w-6 bg-gradient-to-r from-[#0B1220] to-transparent z-10 pointer-events-none" />
+      <div className="absolute right-0 top-0 bottom-0 w-6 bg-gradient-to-l from-[#0B1220] to-transparent z-10 pointer-events-none" />
       <div className="ticker-scroll flex">
         {doubled.map((c, i) => (
           <TickerItem key={`${c.id}-${i}`} commodity={c} />

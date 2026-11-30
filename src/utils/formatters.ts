@@ -46,8 +46,10 @@ export function formatConfidence(c: number): string {
 }
 
 /** Relative time (e.g. "3m ago", "just now") */
-export function formatRelativeTime(date: Date): string {
-  const diff = (Date.now() - date.getTime()) / 1000;
+export function formatRelativeTime(date: Date | string | number): string {
+  const parsed = date instanceof Date ? date : new Date(date);
+  if (Number.isNaN(parsed.getTime())) return 'just now';
+  const diff = (Date.now() - parsed.getTime()) / 1000;
   if (diff < 60) return 'just now';
   if (diff < 3600) return `${Math.floor(diff / 60)}m ago`;
   if (diff < 86400) return `${Math.floor(diff / 3600)}h ago`;
