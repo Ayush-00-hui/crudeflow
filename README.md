@@ -32,7 +32,7 @@ The backend streams telemetry over WebSocket, and the ML layer flags suspicious 
 
 ## Features
 
-| | Feature | What it does |
+| Feature | What it does |
 |---|---|
 | **Maritime Map** | Live tanker positions and the five oil chokepoints; click a vessel or a strait to open a detail drawer. |
 | **Command Bar** | Streaming **Brent, WTI, Dubai, Henry Hub and BDTI** with sparklines, a risk gauge, a vessel counter and a time-horizon selector. |
