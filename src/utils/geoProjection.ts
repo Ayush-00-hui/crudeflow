@@ -1,7 +1,15 @@
+// ============================================================
+// Mercator projection: lon/lat → pixel coords on the SVG canvas
+// ============================================================
 
 export const MAP_WIDTH = 1400;
 export const MAP_HEIGHT = 700;
 
+/**
+ * Convert geographic coordinates to SVG pixel positions.
+ * Uses a simple equirectangular (plate carrée) projection
+ * scaled to fit our 1400×700 SVG viewport.
+ */
 export function lonLatToPixel(
   lon: number,
   lat: number,
@@ -16,6 +24,9 @@ export function lonLatToPixel(
   return [x, y];
 }
 
+/**
+ * Convert pixel coords back to lon/lat (for click hit-testing).
+ */
 export function pixelToLonLat(
   x: number,
   y: number,
@@ -29,6 +40,9 @@ export function pixelToLonLat(
   return [lon, lat];
 }
 
+/**
+ * Compute distance (px) between two svg points.
+ */
 export function pixelDistance(
   x1: number, y1: number,
   x2: number, y2: number
@@ -36,6 +50,10 @@ export function pixelDistance(
   return Math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2);
 }
 
+/**
+ * Build an SVG path string from an array of [lon, lat] waypoints.
+ * Uses smooth cubic bezier curves.
+ */
 export function buildRoutePath(
   waypoints: [number, number][],
   width = MAP_WIDTH,
