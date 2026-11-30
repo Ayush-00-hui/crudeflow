@@ -84,7 +84,7 @@ export function SidePanel({
   return (
     <aside
       aria-label="Intelligence Panel"
-      className="relative shrink-0 w-80 xl:w-96 border-l border-[#203247] bg-[#0B1220] flex flex-col overflow-hidden z-20"
+      className="relative w-full h-full border-l border-[#223548] bg-[#070D15] flex flex-col overflow-hidden z-20"
     >
       {/* Top Quick-Status Strip: Chokepoints & Suspicious Vessels */}
       <div className="px-3 py-2 border-b border-[#203247] bg-[#050A12] shrink-0 space-y-1.5">

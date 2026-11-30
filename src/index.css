@@ -1,31 +1,35 @@
 @import "tailwindcss";
 
 /* ============================================================
-   CRUDEFLOW 2.0 — Enterprise Design System
-   Inspired by Bloomberg Terminal, Palantir Foundry, NASA Mission Control
+   CRUDEFLOW 3.0 — OCEAN INTELLIGENCE DESIGN SYSTEM
    ============================================================ */
 
 :root {
-  --cf-bg-primary: #050A12;
-  --cf-bg-secondary: #0B1220;
-  --cf-bg-panel: #101B2D;
-  --cf-bg-elevated: #152338;
-  --cf-border: #203247;
-  --cf-border-subtle: rgba(32, 50, 71, 0.55);
+  --oi-deep-ocean: #03070D;
+  --oi-obsidian: #070D15;
+  --oi-surface-primary: #0C1521;
+  --oi-surface-elevated: #111E2C;
+  --oi-surface-hover: #192A3D;
+  --oi-border-primary: #223548;
+  --oi-border-subtle: #182737;
 
-  --cf-accent: #38BDF8;
-  --cf-accent-teal: #14B8A6;
-  --cf-status-normal: #22C55E;
-  --cf-status-warning: #F59E0B;
-  --cf-status-critical: #EF4444;
+  --oi-cyan: #38C8EC;
+  --oi-blue: #4285FF;
+  --oi-teal: #2DD4BF;
+  --oi-gold: #D4AB62;
 
-  --cf-text-primary: #E2E8F0;
-  --cf-text-secondary: #94A3B8;
-  --cf-text-muted: #64748B;
+  --oi-success: #34D399;
+  --oi-warning: #F6B94B;
+  --oi-critical: #F45B69;
+  --oi-unknown: #64748B;
 
-  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
-  --font-display: 'Space Grotesk', 'Inter', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --oi-text-primary: #F0F4F8;
+  --oi-text-secondary: #A0B0C3;
+  --oi-text-muted: #718096;
+
+  --font-sans: 'Inter Variable', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk Variable', 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', monospace;
 }
 
 @layer base {
@@ -39,11 +43,16 @@
     height: 100%;
     width: 100%;
     overflow: hidden;
-    background-color: var(--cf-bg-primary);
-    color: var(--cf-text-primary);
+    background-color: var(--oi-deep-ocean);
+    color: var(--oi-text-primary);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--oi-cyan);
+    outline-offset: 2px;
   }
 }
 
@@ -53,35 +62,27 @@
 
 .font-mono {
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }
 
 /* --- Scrollbars --- */
 ::-webkit-scrollbar {
-  width: 5px;
-  height: 5px;
+  width: 6px;
+  height: 6px;
 }
 ::-webkit-scrollbar-track {
   background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(56, 189, 248, 0.16);
+  background: rgba(56, 200, 236, 0.18);
   border-radius: 3px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(56, 189, 248, 0.32);
-}
-
-/* --- Enterprise Panel Surface --- */
-.cf-panel {
-  background-color: var(--cf-bg-panel);
-  border: 1px solid var(--cf-border);
-}
-
-.cf-panel-translucent {
-  background-color: rgba(11, 18, 32, 0.88);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid var(--cf-border);
+  background: rgba(56, 200, 236, 0.35);
 }
 
 /* --- Ticker Scroll Animation --- */
@@ -91,7 +92,7 @@
 }
 
 .ticker-scroll {
-  animation: ticker-scroll 38s linear infinite;
+  animation: ticker-scroll 40s linear infinite;
   width: max-content;
   display: flex;
 }
@@ -100,13 +101,12 @@
   animation-play-state: paused;
 }
 
-/* --- Map SVG Route Flow Animation (2D Fallback) --- */
+/* --- 2D Map Route Flow Animation --- */
 @keyframes flowAnim {
   0% { stroke-dashoffset: 220; }
   100% { stroke-dashoffset: 0; }
 }
 
-/* --- Reduced Motion --- */
 @media (prefers-reduced-motion: reduce) {
   .ticker-scroll {
     animation: none;

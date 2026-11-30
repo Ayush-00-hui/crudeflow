@@ -17,6 +17,8 @@ export function EarthMesh() {
   const useDayNight = useAppStore((s) => s.layers.dayNight);
 
   const cloudRef = useRef<THREE.Mesh>(null);
+  const dayNightRef = useRef(useDayNight);
+  dayNightRef.current = useDayNight;
 
   const segments = graphicsPreset === 'low' ? 48 : graphicsPreset === 'medium' ? 64 : 84;
 
@@ -34,7 +36,7 @@ export function EarthMesh() {
           uDayMap: { value: dayTexture },
           uSpecMap: { value: specularTexture },
           uSunDir: { value: new THREE.Vector3(1.2, 0.45, 0.85).normalize() },
-          uUseDayNight: { value: useDayNight ? 1.0 : 0.0 },
+          uUseDayNight: { value: 1.0 },
         },
         vertexShader: earthVertexShader,
         fragmentShader: earthFragmentShader,
@@ -42,11 +44,6 @@ export function EarthMesh() {
     [dayTexture, specularTexture]
   );
 
-  useEffect(() => {
-    earthMaterial.uniforms.uUseDayNight.value = useDayNight ? 1.0 : 0.0;
-  }, [useDayNight, earthMaterial]);
-
-  // Dispose GPU resources on unmount or texture rebuild
   useEffect(() => {
     return () => {
       dayTexture.dispose();
@@ -63,33 +60,31 @@ export function EarthMesh() {
   }, [bordersGeometry]);
 
   useFrame((_, delta) => {
+    earthMaterial.uniforms.uUseDayNight.value = dayNightRef.current ? 1.0 : 0.0;
     if (cloudRef.current && showClouds) {
-      cloudRef.current.rotation.y += delta * 0.008;
+      cloudRef.current.rotation.y += delta * 0.007;
     }
   });
 
   return (
     <group>
-      {/* Core Earth Sphere */}
       <mesh material={earthMaterial}>
         <sphereGeometry args={[GLOBE_RADIUS, segments, segments]} />
       </mesh>
 
-      {/* Natural Earth Country Boundaries */}
       {showBorders && (
         <lineSegments geometry={bordersGeometry}>
-          <lineBasicMaterial color="#38BDF8" transparent opacity={0.22} />
+          <lineBasicMaterial color="#38C8EC" transparent opacity={0.24} />
         </lineSegments>
       )}
 
-      {/* Subtle Cloud Layer */}
       {showClouds && (
         <mesh ref={cloudRef}>
           <sphereGeometry args={[GLOBE_RADIUS * 1.012, 48, 48]} />
           <meshBasicMaterial
             map={cloudTexture}
             transparent
-            opacity={0.55}
+            opacity={0.5}
             depthWrite={false}
           />
         </mesh>
