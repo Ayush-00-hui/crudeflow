@@ -1,0 +1,4502 @@
+[
+  {
+    "transit_date": "2026-09-01",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 6.5,
+    "daily_throughput_mbbd": 21.89,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-09-02",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 5.0,
+    "daily_throughput_mbbd": 20.99,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-03",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 6.2,
+    "daily_throughput_mbbd": 20.72,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-04",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 7.4,
+    "daily_throughput_mbbd": 20.62,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-05",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 9.7,
+    "daily_throughput_mbbd": 20.87,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-06",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 9.2,
+    "daily_throughput_mbbd": 21.48,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-07",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 6.5,
+    "daily_throughput_mbbd": 20.7,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-08",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 4.9,
+    "daily_throughput_mbbd": 21.4,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-09",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 7.1,
+    "daily_throughput_mbbd": 20.98,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-10",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 5.7,
+    "daily_throughput_mbbd": 21.13,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-11",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 8.0,
+    "daily_throughput_mbbd": 21.41,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-12",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 7.5,
+    "daily_throughput_mbbd": 20.76,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-13",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 6.9,
+    "daily_throughput_mbbd": 21.09,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-14",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 6.8,
+    "daily_throughput_mbbd": 20.59,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-15",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 5.3,
+    "daily_throughput_mbbd": 20.45,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-16",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 8.8,
+    "daily_throughput_mbbd": 21.89,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-17",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 34,
+    "avg_wait_time_hours": 7.8,
+    "daily_throughput_mbbd": 21.2,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-18",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 6.0,
+    "daily_throughput_mbbd": 20.82,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-19",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 10.3,
+    "daily_throughput_mbbd": 20.85,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-20",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 36,
+    "avg_wait_time_hours": 8.6,
+    "daily_throughput_mbbd": 21.19,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-21",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 11.8,
+    "daily_throughput_mbbd": 21.03,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-22",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 6.3,
+    "daily_throughput_mbbd": 21.13,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-23",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 34,
+    "avg_wait_time_hours": 10.1,
+    "daily_throughput_mbbd": 20.53,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-09-24",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 8.7,
+    "daily_throughput_mbbd": 21.27,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-25",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 34,
+    "avg_wait_time_hours": 8.3,
+    "daily_throughput_mbbd": 21.03,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-26",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 8.7,
+    "daily_throughput_mbbd": 21.16,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-27",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 5.6,
+    "daily_throughput_mbbd": 20.85,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-28",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 6.0,
+    "daily_throughput_mbbd": 20.9,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-29",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 9.3,
+    "daily_throughput_mbbd": 20.68,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-30",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 6.5,
+    "daily_throughput_mbbd": 20.83,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-01",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 36,
+    "avg_wait_time_hours": 9.0,
+    "daily_throughput_mbbd": 21.03,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-02",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 5.4,
+    "daily_throughput_mbbd": 20.48,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-03",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 7.2,
+    "daily_throughput_mbbd": 20.83,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-04",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 8.2,
+    "daily_throughput_mbbd": 20.6,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-05",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 7.8,
+    "daily_throughput_mbbd": 20.66,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-06",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 34,
+    "avg_wait_time_hours": 8.7,
+    "daily_throughput_mbbd": 20.97,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-07",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 9.9,
+    "daily_throughput_mbbd": 21.24,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-08",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 8.8,
+    "daily_throughput_mbbd": 21.79,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-09",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 7.5,
+    "daily_throughput_mbbd": 20.37,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-10",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 6.6,
+    "daily_throughput_mbbd": 20.99,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-11",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 6.7,
+    "daily_throughput_mbbd": 21.09,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-12",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 6.6,
+    "daily_throughput_mbbd": 21.12,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-13",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 6.5,
+    "daily_throughput_mbbd": 21.27,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-14",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 6.0,
+    "daily_throughput_mbbd": 21.33,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-15",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 6.6,
+    "daily_throughput_mbbd": 20.85,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-16",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 5.7,
+    "daily_throughput_mbbd": 21.19,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-17",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 34,
+    "avg_wait_time_hours": 8.7,
+    "daily_throughput_mbbd": 20.15,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-18",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 36,
+    "avg_wait_time_hours": 8.5,
+    "daily_throughput_mbbd": 20.74,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-19",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 7.7,
+    "daily_throughput_mbbd": 21.16,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-20",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 9.1,
+    "daily_throughput_mbbd": 20.74,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-21",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 38,
+    "avg_wait_time_hours": 9.7,
+    "daily_throughput_mbbd": 21.49,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-22",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 37,
+    "avg_wait_time_hours": 11.6,
+    "daily_throughput_mbbd": 20.86,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-23",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 8.2,
+    "daily_throughput_mbbd": 21.83,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-24",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 41,
+    "avg_wait_time_hours": 10.5,
+    "daily_throughput_mbbd": 21.56,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-25",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 39,
+    "avg_wait_time_hours": 8.7,
+    "daily_throughput_mbbd": 20.87,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-26",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 8.6,
+    "daily_throughput_mbbd": 21.51,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-27",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 8.2,
+    "daily_throughput_mbbd": 21.47,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-28",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 6.5,
+    "daily_throughput_mbbd": 21.03,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-29",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 38,
+    "avg_wait_time_hours": 11.6,
+    "daily_throughput_mbbd": 21.01,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-30",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 34,
+    "avg_wait_time_hours": 6.4,
+    "daily_throughput_mbbd": 21.36,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-31",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 5.3,
+    "daily_throughput_mbbd": 20.3,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-01",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 10.1,
+    "daily_throughput_mbbd": 21.32,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-02",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 4.0,
+    "daily_throughput_mbbd": 21.62,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-03",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 7.4,
+    "daily_throughput_mbbd": 21.63,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-04",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 8.7,
+    "daily_throughput_mbbd": 21.81,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-05",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 6.5,
+    "daily_throughput_mbbd": 21.08,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-06",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 8.9,
+    "daily_throughput_mbbd": 20.93,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-07",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 6.7,
+    "daily_throughput_mbbd": 21.02,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-08",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 7.8,
+    "daily_throughput_mbbd": 20.98,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-09",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 6.4,
+    "daily_throughput_mbbd": 21.93,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-10",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 6.3,
+    "daily_throughput_mbbd": 20.83,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-11",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 5.6,
+    "daily_throughput_mbbd": 20.82,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-12",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 6.0,
+    "daily_throughput_mbbd": 20.79,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-13",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 38,
+    "avg_wait_time_hours": 11.4,
+    "daily_throughput_mbbd": 21.88,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-14",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 7.3,
+    "daily_throughput_mbbd": 21.21,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-15",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 6.3,
+    "daily_throughput_mbbd": 20.9,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-16",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 4.3,
+    "daily_throughput_mbbd": 21.04,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-17",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 5.2,
+    "daily_throughput_mbbd": 20.99,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-18",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 5.7,
+    "daily_throughput_mbbd": 20.9,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-19",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 7.7,
+    "daily_throughput_mbbd": 21.12,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-20",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 6.7,
+    "daily_throughput_mbbd": 20.52,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-21",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 7.2,
+    "daily_throughput_mbbd": 21.38,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-22",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 6.1,
+    "daily_throughput_mbbd": 21.07,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-23",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 41,
+    "avg_wait_time_hours": 8.9,
+    "daily_throughput_mbbd": 20.67,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-24",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 34,
+    "avg_wait_time_hours": 8.3,
+    "daily_throughput_mbbd": 21.33,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-25",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 10.7,
+    "daily_throughput_mbbd": 21.25,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-26",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 10.8,
+    "daily_throughput_mbbd": 21.23,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-27",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 37,
+    "avg_wait_time_hours": 8.1,
+    "daily_throughput_mbbd": 21.68,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-28",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 36,
+    "avg_wait_time_hours": 10.2,
+    "daily_throughput_mbbd": 21.25,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-29",
+    "chokepoint_id": "hormuz",
+    "chokepoint_name": "Strait of Hormuz",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 6.5,
+    "daily_throughput_mbbd": 20.78,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-01",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 3.5,
+    "daily_throughput_mbbd": 16.26,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-09-02",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.74,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-03",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 2.4,
+    "daily_throughput_mbbd": 16.06,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-04",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 2.8,
+    "daily_throughput_mbbd": 16.26,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-05",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 2.9,
+    "daily_throughput_mbbd": 15.93,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-06",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 4.7,
+    "daily_throughput_mbbd": 16.63,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-07",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 2.7,
+    "daily_throughput_mbbd": 16.37,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-08",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 2.9,
+    "daily_throughput_mbbd": 16.04,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-09",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 3.7,
+    "daily_throughput_mbbd": 16.81,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-10",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.8,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-11",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 4.0,
+    "daily_throughput_mbbd": 16.61,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-12",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 3.0,
+    "daily_throughput_mbbd": 16.74,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-09-13",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 2.5,
+    "daily_throughput_mbbd": 15.88,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-14",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 2.7,
+    "daily_throughput_mbbd": 15.83,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-15",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 3.9,
+    "daily_throughput_mbbd": 16.54,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-16",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 4.3,
+    "daily_throughput_mbbd": 15.79,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-17",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 1.6,
+    "daily_throughput_mbbd": 15.79,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-18",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 2.5,
+    "daily_throughput_mbbd": 16.0,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-19",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 1.9,
+    "daily_throughput_mbbd": 16.45,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-20",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 3.5,
+    "daily_throughput_mbbd": 16.07,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-21",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 4.3,
+    "daily_throughput_mbbd": 16.31,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-22",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 2.2,
+    "daily_throughput_mbbd": 15.84,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-23",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.61,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-24",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 3.6,
+    "daily_throughput_mbbd": 16.69,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-25",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 2.9,
+    "daily_throughput_mbbd": 16.43,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-26",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 3.2,
+    "daily_throughput_mbbd": 16.3,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-27",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 1.6,
+    "daily_throughput_mbbd": 15.72,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-28",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 3.8,
+    "daily_throughput_mbbd": 16.47,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-29",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 4.5,
+    "daily_throughput_mbbd": 16.24,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-30",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 2.3,
+    "daily_throughput_mbbd": 15.91,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-01",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 15,
+    "avg_wait_time_hours": 3.3,
+    "daily_throughput_mbbd": 16.2,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-02",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 3.2,
+    "daily_throughput_mbbd": 15.95,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-03",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 2.4,
+    "daily_throughput_mbbd": 16.6,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-04",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.4,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-05",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 3.0,
+    "daily_throughput_mbbd": 15.85,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-06",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 15.86,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-07",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 15,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.05,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-08",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 3.8,
+    "daily_throughput_mbbd": 15.88,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-09",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 1.6,
+    "daily_throughput_mbbd": 16.42,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-10",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 4.3,
+    "daily_throughput_mbbd": 16.75,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-11",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.34,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-12",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 2.3,
+    "daily_throughput_mbbd": 15.69,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-13",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 2.6,
+    "daily_throughput_mbbd": 16.51,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-14",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 4.7,
+    "daily_throughput_mbbd": 16.13,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-15",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 2.9,
+    "daily_throughput_mbbd": 16.8,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-16",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 5.9,
+    "daily_throughput_mbbd": 16.14,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-17",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 3.3,
+    "daily_throughput_mbbd": 16.0,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-18",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.16,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-19",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 3.4,
+    "daily_throughput_mbbd": 16.62,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-20",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 2.9,
+    "daily_throughput_mbbd": 15.99,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-21",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 15.66,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-22",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 1.9,
+    "daily_throughput_mbbd": 16.25,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-23",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 3.2,
+    "daily_throughput_mbbd": 15.91,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-24",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 4.9,
+    "daily_throughput_mbbd": 16.13,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-25",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 4.2,
+    "daily_throughput_mbbd": 16.65,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-26",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 1.7,
+    "daily_throughput_mbbd": 16.12,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-27",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 4.3,
+    "daily_throughput_mbbd": 15.91,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-28",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 2.8,
+    "daily_throughput_mbbd": 15.65,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-29",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 3.0,
+    "daily_throughput_mbbd": 16.44,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-30",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 2.9,
+    "daily_throughput_mbbd": 16.25,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-31",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.19,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-01",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 3.0,
+    "daily_throughput_mbbd": 16.37,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-02",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.44,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-03",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 3.4,
+    "daily_throughput_mbbd": 16.28,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-04",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 6.8,
+    "daily_throughput_mbbd": 15.0,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-05",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 2.8,
+    "daily_throughput_mbbd": 16.35,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-06",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 2.6,
+    "daily_throughput_mbbd": 15.39,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-07",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 2.0,
+    "daily_throughput_mbbd": 16.93,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-08",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 1.1,
+    "daily_throughput_mbbd": 15.93,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-09",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 4.7,
+    "daily_throughput_mbbd": 16.38,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-10",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 2.0,
+    "daily_throughput_mbbd": 16.2,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-11",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 2.7,
+    "daily_throughput_mbbd": 16.19,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-12",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 3.0,
+    "daily_throughput_mbbd": 17.09,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-13",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 2.5,
+    "daily_throughput_mbbd": 15.16,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-14",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 15.74,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-15",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 3.4,
+    "daily_throughput_mbbd": 16.38,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-16",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 2.7,
+    "daily_throughput_mbbd": 16.31,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-17",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 3.8,
+    "daily_throughput_mbbd": 16.02,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-18",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 4.3,
+    "daily_throughput_mbbd": 16.55,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-19",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 6.0,
+    "daily_throughput_mbbd": 16.04,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-20",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 2.0,
+    "daily_throughput_mbbd": 16.06,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-21",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 3.9,
+    "daily_throughput_mbbd": 16.75,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-22",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 4.6,
+    "daily_throughput_mbbd": 15.9,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-23",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 5.7,
+    "daily_throughput_mbbd": 16.38,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-24",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 16.49,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-25",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 5.4,
+    "daily_throughput_mbbd": 16.08,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-26",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 3.9,
+    "daily_throughput_mbbd": 16.6,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-27",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 3.9,
+    "daily_throughput_mbbd": 16.47,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-28",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 3.0,
+    "daily_throughput_mbbd": 16.07,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-29",
+    "chokepoint_id": "malacca",
+    "chokepoint_name": "Strait of Malacca",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 1.0,
+    "daily_throughput_mbbd": 15.65,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-01",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 10,
+    "avg_wait_time_hours": 16.9,
+    "daily_throughput_mbbd": 6.14,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-02",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 9,
+    "avg_wait_time_hours": 11.7,
+    "daily_throughput_mbbd": 5.95,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-03",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 21.0,
+    "daily_throughput_mbbd": 5.78,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-04",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 12,
+    "avg_wait_time_hours": 18.9,
+    "daily_throughput_mbbd": 6.58,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-05",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 10,
+    "avg_wait_time_hours": 12.0,
+    "daily_throughput_mbbd": 5.29,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-06",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 18.1,
+    "daily_throughput_mbbd": 5.86,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-07",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 9,
+    "avg_wait_time_hours": 12.8,
+    "daily_throughput_mbbd": 5.47,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-08",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 15,
+    "avg_wait_time_hours": 22.1,
+    "daily_throughput_mbbd": 6.43,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-09",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 11,
+    "avg_wait_time_hours": 15.5,
+    "daily_throughput_mbbd": 6.3,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-10",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 11,
+    "avg_wait_time_hours": 13.8,
+    "daily_throughput_mbbd": 6.1,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-11",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 25.2,
+    "daily_throughput_mbbd": 5.55,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-12",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 24.5,
+    "daily_throughput_mbbd": 5.77,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-13",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 9,
+    "avg_wait_time_hours": 10.4,
+    "daily_throughput_mbbd": 6.43,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-14",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 22.2,
+    "daily_throughput_mbbd": 6.05,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-15",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 15,
+    "avg_wait_time_hours": 21.8,
+    "daily_throughput_mbbd": 6.13,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-16",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 19.8,
+    "daily_throughput_mbbd": 6.26,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-17",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 22.6,
+    "daily_throughput_mbbd": 6.0,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-18",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 22.4,
+    "daily_throughput_mbbd": 5.91,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-19",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 15,
+    "avg_wait_time_hours": 22.6,
+    "daily_throughput_mbbd": 5.65,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-20",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 21.9,
+    "daily_throughput_mbbd": 5.82,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-21",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 29.6,
+    "daily_throughput_mbbd": 5.82,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-22",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 20.6,
+    "daily_throughput_mbbd": 5.87,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-23",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 30.6,
+    "daily_throughput_mbbd": 6.0,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-24",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 15,
+    "avg_wait_time_hours": 22.1,
+    "daily_throughput_mbbd": 6.21,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-25",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 22.3,
+    "daily_throughput_mbbd": 7.04,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-26",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 11,
+    "avg_wait_time_hours": 15.6,
+    "daily_throughput_mbbd": 5.83,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-27",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 23.3,
+    "daily_throughput_mbbd": 6.71,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-28",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 8,
+    "avg_wait_time_hours": 10.2,
+    "daily_throughput_mbbd": 5.67,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-29",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 12,
+    "avg_wait_time_hours": 17.2,
+    "daily_throughput_mbbd": 6.42,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-30",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 29.0,
+    "daily_throughput_mbbd": 6.63,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-01",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 22.5,
+    "daily_throughput_mbbd": 6.27,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-02",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 26.7,
+    "daily_throughput_mbbd": 4.04,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-03",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 32.5,
+    "daily_throughput_mbbd": 4.08,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-04",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 36.6,
+    "daily_throughput_mbbd": 3.14,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-05",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 29.8,
+    "daily_throughput_mbbd": 3.41,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-06",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 31.4,
+    "daily_throughput_mbbd": 4.09,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-07",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 23.0,
+    "daily_throughput_mbbd": 4.43,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-08",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 25.5,
+    "daily_throughput_mbbd": 3.48,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-09",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 22.9,
+    "daily_throughput_mbbd": 4.06,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-10",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 34.1,
+    "daily_throughput_mbbd": 3.99,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-11",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 23.3,
+    "daily_throughput_mbbd": 4.23,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-12",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 25.4,
+    "daily_throughput_mbbd": 4.03,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-13",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 28.4,
+    "daily_throughput_mbbd": 3.65,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-14",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 37.8,
+    "daily_throughput_mbbd": 2.96,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-15",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 21.8,
+    "daily_throughput_mbbd": 3.64,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-16",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 32.8,
+    "daily_throughput_mbbd": 3.67,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-17",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 24.9,
+    "daily_throughput_mbbd": 4.62,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-18",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 36.4,
+    "daily_throughput_mbbd": 4.12,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-19",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 32.3,
+    "daily_throughput_mbbd": 3.95,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-20",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 30.9,
+    "daily_throughput_mbbd": 3.25,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-21",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 44.8,
+    "daily_throughput_mbbd": 3.94,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-22",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 28.0,
+    "daily_throughput_mbbd": 3.71,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-23",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 37.0,
+    "daily_throughput_mbbd": 3.9,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-24",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 33.2,
+    "daily_throughput_mbbd": 3.93,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-25",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 34.9,
+    "daily_throughput_mbbd": 3.86,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-26",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 35.7,
+    "daily_throughput_mbbd": 3.61,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-27",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 41.5,
+    "daily_throughput_mbbd": 3.85,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-28",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 33.0,
+    "daily_throughput_mbbd": 4.05,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-29",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 36.5,
+    "daily_throughput_mbbd": 3.76,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-30",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 36.5,
+    "daily_throughput_mbbd": 3.52,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-31",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 28.6,
+    "daily_throughput_mbbd": 4.47,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-01",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 34.8,
+    "daily_throughput_mbbd": 4.25,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-02",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 28.8,
+    "daily_throughput_mbbd": 3.88,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-03",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 35.2,
+    "daily_throughput_mbbd": 3.56,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-04",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 33.8,
+    "daily_throughput_mbbd": 4.22,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-05",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 37.3,
+    "daily_throughput_mbbd": 3.68,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-06",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 37.9,
+    "daily_throughput_mbbd": 3.53,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-07",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 31.3,
+    "daily_throughput_mbbd": 3.67,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-08",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 30.1,
+    "daily_throughput_mbbd": 3.79,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-09",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 27.9,
+    "daily_throughput_mbbd": 4.51,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-10",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 32.3,
+    "daily_throughput_mbbd": 3.01,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-11",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 22.7,
+    "daily_throughput_mbbd": 4.12,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-12",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 26.9,
+    "daily_throughput_mbbd": 3.85,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-13",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 30.0,
+    "daily_throughput_mbbd": 3.83,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-14",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 28.2,
+    "daily_throughput_mbbd": 3.83,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-15",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 38.6,
+    "daily_throughput_mbbd": 3.43,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-16",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 31.8,
+    "daily_throughput_mbbd": 4.38,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-17",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 37.6,
+    "daily_throughput_mbbd": 3.59,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-18",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 35.8,
+    "daily_throughput_mbbd": 3.57,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-19",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 35.3,
+    "daily_throughput_mbbd": 4.22,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-20",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 31.8,
+    "daily_throughput_mbbd": 3.83,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-21",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 35.0,
+    "daily_throughput_mbbd": 3.55,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-22",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 42.2,
+    "daily_throughput_mbbd": 4.33,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-23",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 30.1,
+    "daily_throughput_mbbd": 3.79,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-24",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 30.3,
+    "daily_throughput_mbbd": 4.26,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-25",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 33.8,
+    "daily_throughput_mbbd": 3.54,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-26",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 32.1,
+    "daily_throughput_mbbd": 3.65,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-27",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 33.4,
+    "daily_throughput_mbbd": 3.96,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-28",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 33.5,
+    "daily_throughput_mbbd": 3.65,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-29",
+    "chokepoint_id": "bab-el-mandeb",
+    "chokepoint_name": "Bab el-Mandeb",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 25.4,
+    "daily_throughput_mbbd": 4.26,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-09-01",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 18.1,
+    "daily_throughput_mbbd": 5.28,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-02",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 14.1,
+    "daily_throughput_mbbd": 4.94,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-03",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 12.4,
+    "daily_throughput_mbbd": 4.48,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-04",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 11.6,
+    "daily_throughput_mbbd": 5.08,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-09-05",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 11.0,
+    "daily_throughput_mbbd": 5.1,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-06",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 12.3,
+    "daily_throughput_mbbd": 5.51,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-07",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 17.1,
+    "daily_throughput_mbbd": 5.24,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-08",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 13.9,
+    "daily_throughput_mbbd": 4.73,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-09",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 10.5,
+    "daily_throughput_mbbd": 4.8,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-10",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 12.8,
+    "daily_throughput_mbbd": 5.23,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-11",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 15.2,
+    "daily_throughput_mbbd": 3.72,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-12",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 12.2,
+    "daily_throughput_mbbd": 4.77,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-13",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 11.8,
+    "daily_throughput_mbbd": 4.71,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-14",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 16.1,
+    "daily_throughput_mbbd": 4.91,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-15",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 12.0,
+    "daily_throughput_mbbd": 5.35,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-16",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 13.4,
+    "daily_throughput_mbbd": 4.87,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-17",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 15.2,
+    "daily_throughput_mbbd": 4.95,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-18",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 11.5,
+    "daily_throughput_mbbd": 5.08,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-19",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 15.1,
+    "daily_throughput_mbbd": 5.5,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-20",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 17.4,
+    "daily_throughput_mbbd": 4.51,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-21",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 15.2,
+    "daily_throughput_mbbd": 3.32,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-22",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 14.4,
+    "daily_throughput_mbbd": 5.02,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-23",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 15.7,
+    "daily_throughput_mbbd": 5.0,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-24",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 14.7,
+    "daily_throughput_mbbd": 5.45,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-25",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 14.9,
+    "daily_throughput_mbbd": 5.25,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-26",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 14.8,
+    "daily_throughput_mbbd": 4.57,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-27",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 18.3,
+    "daily_throughput_mbbd": 5.26,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-28",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 12.5,
+    "daily_throughput_mbbd": 5.29,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-09-29",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 17.6,
+    "daily_throughput_mbbd": 4.58,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-30",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 14.7,
+    "daily_throughput_mbbd": 3.9,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-01",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 12.0,
+    "daily_throughput_mbbd": 5.41,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-02",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 13.1,
+    "daily_throughput_mbbd": 5.08,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-03",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 13.3,
+    "daily_throughput_mbbd": 5.16,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-04",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 13.4,
+    "daily_throughput_mbbd": 4.65,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-05",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 15.6,
+    "daily_throughput_mbbd": 4.59,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-06",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 10.8,
+    "daily_throughput_mbbd": 5.34,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-07",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 16.0,
+    "daily_throughput_mbbd": 4.2,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-08",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 10.4,
+    "daily_throughput_mbbd": 4.8,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-09",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 12.9,
+    "daily_throughput_mbbd": 5.11,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-10",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 15.1,
+    "daily_throughput_mbbd": 4.24,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-11",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 16.7,
+    "daily_throughput_mbbd": 4.88,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-12",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 10.0,
+    "daily_throughput_mbbd": 5.52,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-13",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 12.7,
+    "daily_throughput_mbbd": 4.85,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-14",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 13.7,
+    "daily_throughput_mbbd": 5.02,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-15",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 13.6,
+    "daily_throughput_mbbd": 5.89,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-16",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 14.7,
+    "daily_throughput_mbbd": 4.95,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-17",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 16.1,
+    "daily_throughput_mbbd": 4.96,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-18",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 12.6,
+    "daily_throughput_mbbd": 4.87,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-19",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 14.1,
+    "daily_throughput_mbbd": 5.2,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-20",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 12.0,
+    "daily_throughput_mbbd": 5.4,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-21",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 15.5,
+    "daily_throughput_mbbd": 4.79,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-22",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 15.8,
+    "daily_throughput_mbbd": 4.73,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-23",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 15.5,
+    "daily_throughput_mbbd": 5.48,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-24",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 17,
+    "avg_wait_time_hours": 13.0,
+    "daily_throughput_mbbd": 4.76,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-25",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 18.4,
+    "daily_throughput_mbbd": 5.28,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-26",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 15.8,
+    "daily_throughput_mbbd": 5.42,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-27",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 14.4,
+    "daily_throughput_mbbd": 4.45,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-28",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 19.3,
+    "daily_throughput_mbbd": 5.03,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-29",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 13.9,
+    "daily_throughput_mbbd": 4.34,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-30",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 11.0,
+    "daily_throughput_mbbd": 4.9,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-31",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 14.8,
+    "daily_throughput_mbbd": 5.12,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-01",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 18.0,
+    "daily_throughput_mbbd": 4.42,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-02",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 15.5,
+    "daily_throughput_mbbd": 5.11,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-03",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 13,
+    "avg_wait_time_hours": 8.7,
+    "daily_throughput_mbbd": 5.11,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-04",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 18.1,
+    "daily_throughput_mbbd": 4.73,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-05",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 15,
+    "avg_wait_time_hours": 10.2,
+    "daily_throughput_mbbd": 5.32,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-06",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 14,
+    "avg_wait_time_hours": 11.7,
+    "daily_throughput_mbbd": 4.47,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-07",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 13.5,
+    "daily_throughput_mbbd": 4.05,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-08",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 13.5,
+    "daily_throughput_mbbd": 5.45,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-09",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 11.9,
+    "daily_throughput_mbbd": 4.45,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-10",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 15.2,
+    "daily_throughput_mbbd": 4.77,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-11",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 16,
+    "avg_wait_time_hours": 9.0,
+    "daily_throughput_mbbd": 5.04,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-12",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 13.4,
+    "daily_throughput_mbbd": 5.6,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-13",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 15.1,
+    "daily_throughput_mbbd": 4.84,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-14",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 12.9,
+    "daily_throughput_mbbd": 5.29,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-15",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 18,
+    "avg_wait_time_hours": 14.4,
+    "daily_throughput_mbbd": 4.26,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-16",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 14.8,
+    "daily_throughput_mbbd": 4.5,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-17",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 14.2,
+    "daily_throughput_mbbd": 4.89,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-18",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 13.7,
+    "daily_throughput_mbbd": 5.09,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-19",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 13.9,
+    "daily_throughput_mbbd": 4.46,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-20",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 13.7,
+    "daily_throughput_mbbd": 4.39,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-21",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 19.3,
+    "daily_throughput_mbbd": 4.6,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-22",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 13.5,
+    "daily_throughput_mbbd": 4.37,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-23",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 15.1,
+    "daily_throughput_mbbd": 4.95,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-24",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 16.6,
+    "daily_throughput_mbbd": 3.96,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-25",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 16.8,
+    "daily_throughput_mbbd": 5.16,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-26",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 15.1,
+    "daily_throughput_mbbd": 4.98,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-27",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 13.2,
+    "daily_throughput_mbbd": 4.64,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-28",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 16.9,
+    "daily_throughput_mbbd": 4.22,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-29",
+    "chokepoint_id": "suez",
+    "chokepoint_name": "Suez Canal",
+    "vessels_in_queue": 19,
+    "avg_wait_time_hours": 15.4,
+    "daily_throughput_mbbd": 4.69,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-01",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 15.7,
+    "daily_throughput_mbbd": 2.77,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-02",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 15.1,
+    "daily_throughput_mbbd": 3.12,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-03",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 17.3,
+    "daily_throughput_mbbd": 3.0,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-04",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 18.7,
+    "daily_throughput_mbbd": 2.37,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-05",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 18.2,
+    "daily_throughput_mbbd": 3.28,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-06",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 13.6,
+    "daily_throughput_mbbd": 3.02,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-07",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 13.8,
+    "daily_throughput_mbbd": 2.45,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-08",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 17.9,
+    "daily_throughput_mbbd": 3.13,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-09",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 16.0,
+    "daily_throughput_mbbd": 3.39,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-10",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 12.8,
+    "daily_throughput_mbbd": 3.93,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-11",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 17.3,
+    "daily_throughput_mbbd": 3.01,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-12",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 10.2,
+    "daily_throughput_mbbd": 3.18,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-13",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 15.0,
+    "daily_throughput_mbbd": 2.88,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-14",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 15.2,
+    "daily_throughput_mbbd": 2.9,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-15",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 13.2,
+    "daily_throughput_mbbd": 3.14,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-16",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 14.2,
+    "daily_throughput_mbbd": 3.51,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-17",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 17.8,
+    "daily_throughput_mbbd": 3.04,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-18",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 14.3,
+    "daily_throughput_mbbd": 2.89,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-19",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 18.4,
+    "daily_throughput_mbbd": 2.99,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-20",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 17.5,
+    "daily_throughput_mbbd": 3.16,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-21",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 13.0,
+    "daily_throughput_mbbd": 3.04,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-22",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 13.6,
+    "daily_throughput_mbbd": 3.69,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-23",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 19.9,
+    "daily_throughput_mbbd": 2.58,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-24",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 20.2,
+    "daily_throughput_mbbd": 3.05,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-25",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 14.2,
+    "daily_throughput_mbbd": 3.84,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-26",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 15.1,
+    "daily_throughput_mbbd": 4.24,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-27",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 16.6,
+    "daily_throughput_mbbd": 2.88,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-28",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 15.9,
+    "daily_throughput_mbbd": 3.21,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-29",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 13.7,
+    "daily_throughput_mbbd": 3.04,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-09-30",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 17.4,
+    "daily_throughput_mbbd": 2.98,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-01",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 15.8,
+    "daily_throughput_mbbd": 3.08,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-02",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 14.4,
+    "daily_throughput_mbbd": 3.34,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-03",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 16.5,
+    "daily_throughput_mbbd": 3.2,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-04",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 13.9,
+    "daily_throughput_mbbd": 2.56,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-05",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 14.3,
+    "daily_throughput_mbbd": 2.73,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-06",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 18.1,
+    "daily_throughput_mbbd": 3.03,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-07",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 20.2,
+    "daily_throughput_mbbd": 3.25,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-08",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 16.6,
+    "daily_throughput_mbbd": 3.23,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-09",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 18.3,
+    "daily_throughput_mbbd": 3.08,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-10",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 15.9,
+    "daily_throughput_mbbd": 3.67,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-11",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 14.1,
+    "daily_throughput_mbbd": 3.03,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-12",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 20,
+    "avg_wait_time_hours": 8.8,
+    "daily_throughput_mbbd": 3.0,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-13",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 14.8,
+    "daily_throughput_mbbd": 3.37,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-14",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 16.5,
+    "daily_throughput_mbbd": 3.15,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-15",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 15.3,
+    "daily_throughput_mbbd": 3.18,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-16",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 12.2,
+    "daily_throughput_mbbd": 2.94,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-17",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 17.6,
+    "daily_throughput_mbbd": 4.1,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-18",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 32,
+    "avg_wait_time_hours": 17.9,
+    "daily_throughput_mbbd": 3.24,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-19",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 34,
+    "avg_wait_time_hours": 18.8,
+    "daily_throughput_mbbd": 3.13,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-20",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 18.3,
+    "daily_throughput_mbbd": 3.33,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-10-21",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 17.2,
+    "daily_throughput_mbbd": 3.32,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-22",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 17.9,
+    "daily_throughput_mbbd": 3.58,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-23",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 19.7,
+    "daily_throughput_mbbd": 3.21,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-24",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 17.6,
+    "daily_throughput_mbbd": 3.08,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-25",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 33,
+    "avg_wait_time_hours": 20.8,
+    "daily_throughput_mbbd": 3.52,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-26",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 15.3,
+    "daily_throughput_mbbd": 3.75,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-27",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 35,
+    "avg_wait_time_hours": 21.2,
+    "daily_throughput_mbbd": 2.96,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-28",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 15.8,
+    "daily_throughput_mbbd": 2.86,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-29",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 15.9,
+    "daily_throughput_mbbd": 2.85,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-30",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 19.7,
+    "daily_throughput_mbbd": 2.81,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-10-31",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 14.1,
+    "daily_throughput_mbbd": 3.48,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-01",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 13.7,
+    "daily_throughput_mbbd": 2.75,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-02",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 21,
+    "avg_wait_time_hours": 13.7,
+    "daily_throughput_mbbd": 2.79,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-03",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 17.0,
+    "daily_throughput_mbbd": 3.65,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-04",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 18.6,
+    "daily_throughput_mbbd": 3.38,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-05",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 25,
+    "avg_wait_time_hours": 13.9,
+    "daily_throughput_mbbd": 2.77,
+    "weather_state": "ROUGH",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-06",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 15.8,
+    "daily_throughput_mbbd": 3.12,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-07",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 14.5,
+    "daily_throughput_mbbd": 3.32,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-08",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 23,
+    "avg_wait_time_hours": 16.4,
+    "daily_throughput_mbbd": 3.02,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-09",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 22,
+    "avg_wait_time_hours": 12.3,
+    "daily_throughput_mbbd": 2.96,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-10",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 14.4,
+    "daily_throughput_mbbd": 2.92,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-11",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 13.9,
+    "daily_throughput_mbbd": 2.56,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-12",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 13.8,
+    "daily_throughput_mbbd": 3.07,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-13",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 18.4,
+    "daily_throughput_mbbd": 2.66,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-14",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 24,
+    "avg_wait_time_hours": 12.8,
+    "daily_throughput_mbbd": 3.59,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-15",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 31,
+    "avg_wait_time_hours": 16.7,
+    "daily_throughput_mbbd": 2.88,
+    "weather_state": "MODERATE",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-16",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 17.6,
+    "daily_throughput_mbbd": 2.74,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-17",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 18.7,
+    "daily_throughput_mbbd": 3.36,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-18",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 17.8,
+    "daily_throughput_mbbd": 2.53,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-19",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 34,
+    "avg_wait_time_hours": 21.3,
+    "daily_throughput_mbbd": 2.61,
+    "weather_state": "CALM",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-20",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 19.6,
+    "daily_throughput_mbbd": 2.41,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-21",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 15.3,
+    "daily_throughput_mbbd": 2.92,
+    "weather_state": "CALM",
+    "incident_reported": true
+  },
+  {
+    "transit_date": "2026-11-22",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 19.2,
+    "daily_throughput_mbbd": 3.4,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-23",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 26,
+    "avg_wait_time_hours": 16.1,
+    "daily_throughput_mbbd": 3.52,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-24",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 16.8,
+    "daily_throughput_mbbd": 3.55,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-25",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 28,
+    "avg_wait_time_hours": 17.2,
+    "daily_throughput_mbbd": 3.03,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-26",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 16.3,
+    "daily_throughput_mbbd": 2.3,
+    "weather_state": "MODERATE",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-27",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 29,
+    "avg_wait_time_hours": 16.4,
+    "daily_throughput_mbbd": 2.48,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-28",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 30,
+    "avg_wait_time_hours": 18.2,
+    "daily_throughput_mbbd": 3.21,
+    "weather_state": "ROUGH",
+    "incident_reported": false
+  },
+  {
+    "transit_date": "2026-11-29",
+    "chokepoint_id": "bosporus",
+    "chokepoint_name": "Bosporus Strait",
+    "vessels_in_queue": 27,
+    "avg_wait_time_hours": 15.2,
+    "daily_throughput_mbbd": 3.13,
+    "weather_state": "STORM_ALERT",
+    "incident_reported": false
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "date": "2026-09-01",
+    "brent_usd_bbl": 84.4,
+    "wti_usd_bbl": 81.2,
+    "dubai_usd_bbl": 83.02,
+    "henry_hub_usd_mmbtu": 2.423,
+    "bdti_index_points": 1151.2,
+    "brent_wti_spread": 3.2
+  },
+  {
+    "date": "2026-09-02",
+    "brent_usd_bbl": 83.21,
+    "wti_usd_bbl": 79.29,
+    "dubai_usd_bbl": 81.91,
+    "henry_hub_usd_mmbtu": 2.338,
+    "bdti_index_points": 1136.8,
+    "brent_wti_spread": 3.92
+  },
+  {
+    "date": "2026-09-03",
+    "brent_usd_bbl": 84.4,
+    "wti_usd_bbl": 80.51,
+    "dubai_usd_bbl": 83.02,
+    "henry_hub_usd_mmbtu": 2.354,
+    "bdti_index_points": 1185.1,
+    "brent_wti_spread": 3.89
+  },
+  {
+    "date": "2026-09-04",
+    "brent_usd_bbl": 82.87,
+    "wti_usd_bbl": 78.65,
+    "dubai_usd_bbl": 81.59,
+    "henry_hub_usd_mmbtu": 2.26,
+    "bdti_index_points": 1141.4,
+    "brent_wti_spread": 4.22
+  },
+  {
+    "date": "2026-09-05",
+    "brent_usd_bbl": 82.63,
+    "wti_usd_bbl": 78.57,
+    "dubai_usd_bbl": 81.36,
+    "henry_hub_usd_mmbtu": 2.19,
+    "bdti_index_points": 1141.3,
+    "brent_wti_spread": 4.06
+  },
+  {
+    "date": "2026-09-06",
+    "brent_usd_bbl": 82.56,
+    "wti_usd_bbl": 78.42,
+    "dubai_usd_bbl": 81.29,
+    "henry_hub_usd_mmbtu": 2.19,
+    "bdti_index_points": 1152.7,
+    "brent_wti_spread": 4.14
+  },
+  {
+    "date": "2026-09-07",
+    "brent_usd_bbl": 80.62,
+    "wti_usd_bbl": 76.69,
+    "dubai_usd_bbl": 79.48,
+    "henry_hub_usd_mmbtu": 2.188,
+    "bdti_index_points": 1109.2,
+    "brent_wti_spread": 3.93
+  },
+  {
+    "date": "2026-09-08",
+    "brent_usd_bbl": 82.18,
+    "wti_usd_bbl": 77.81,
+    "dubai_usd_bbl": 80.95,
+    "henry_hub_usd_mmbtu": 2.19,
+    "bdti_index_points": 1143.3,
+    "brent_wti_spread": 4.37
+  },
+  {
+    "date": "2026-09-09",
+    "brent_usd_bbl": 82.14,
+    "wti_usd_bbl": 77.96,
+    "dubai_usd_bbl": 80.91,
+    "henry_hub_usd_mmbtu": 2.209,
+    "bdti_index_points": 1137.8,
+    "brent_wti_spread": 4.18
+  },
+  {
+    "date": "2026-09-10",
+    "brent_usd_bbl": 82.62,
+    "wti_usd_bbl": 78.58,
+    "dubai_usd_bbl": 81.36,
+    "henry_hub_usd_mmbtu": 2.216,
+    "bdti_index_points": 1138.9,
+    "brent_wti_spread": 4.04
+  },
+  {
+    "date": "2026-09-11",
+    "brent_usd_bbl": 83.47,
+    "wti_usd_bbl": 79.36,
+    "dubai_usd_bbl": 82.15,
+    "henry_hub_usd_mmbtu": 2.199,
+    "bdti_index_points": 1150.9,
+    "brent_wti_spread": 4.11
+  },
+  {
+    "date": "2026-09-12",
+    "brent_usd_bbl": 82.95,
+    "wti_usd_bbl": 79.48,
+    "dubai_usd_bbl": 81.66,
+    "henry_hub_usd_mmbtu": 2.232,
+    "bdti_index_points": 1137.7,
+    "brent_wti_spread": 3.47
+  },
+  {
+    "date": "2026-09-13",
+    "brent_usd_bbl": 82.75,
+    "wti_usd_bbl": 79.38,
+    "dubai_usd_bbl": 81.47,
+    "henry_hub_usd_mmbtu": 2.247,
+    "bdti_index_points": 1148.5,
+    "brent_wti_spread": 3.37
+  },
+  {
+    "date": "2026-09-14",
+    "brent_usd_bbl": 81.47,
+    "wti_usd_bbl": 78.09,
+    "dubai_usd_bbl": 80.27,
+    "henry_hub_usd_mmbtu": 2.232,
+    "bdti_index_points": 1124.6,
+    "brent_wti_spread": 3.38
+  },
+  {
+    "date": "2026-09-15",
+    "brent_usd_bbl": 80.62,
+    "wti_usd_bbl": 77.18,
+    "dubai_usd_bbl": 79.47,
+    "henry_hub_usd_mmbtu": 2.164,
+    "bdti_index_points": 1141.0,
+    "brent_wti_spread": 3.44
+  },
+  {
+    "date": "2026-09-16",
+    "brent_usd_bbl": 80.48,
+    "wti_usd_bbl": 77.01,
+    "dubai_usd_bbl": 79.33,
+    "henry_hub_usd_mmbtu": 2.274,
+    "bdti_index_points": 1125.3,
+    "brent_wti_spread": 3.47
+  },
+  {
+    "date": "2026-09-17",
+    "brent_usd_bbl": 78.4,
+    "wti_usd_bbl": 75.57,
+    "dubai_usd_bbl": 77.39,
+    "henry_hub_usd_mmbtu": 2.354,
+    "bdti_index_points": 1096.2,
+    "brent_wti_spread": 2.83
+  },
+  {
+    "date": "2026-09-18",
+    "brent_usd_bbl": 79.32,
+    "wti_usd_bbl": 76.98,
+    "dubai_usd_bbl": 78.25,
+    "henry_hub_usd_mmbtu": 2.302,
+    "bdti_index_points": 1082.1,
+    "brent_wti_spread": 2.34
+  },
+  {
+    "date": "2026-09-19",
+    "brent_usd_bbl": 78.87,
+    "wti_usd_bbl": 76.97,
+    "dubai_usd_bbl": 77.83,
+    "henry_hub_usd_mmbtu": 2.325,
+    "bdti_index_points": 1068.0,
+    "brent_wti_spread": 1.9
+  },
+  {
+    "date": "2026-09-20",
+    "brent_usd_bbl": 79.35,
+    "wti_usd_bbl": 77.8,
+    "dubai_usd_bbl": 78.28,
+    "henry_hub_usd_mmbtu": 2.335,
+    "bdti_index_points": 1083.7,
+    "brent_wti_spread": 1.55
+  },
+  {
+    "date": "2026-09-21",
+    "brent_usd_bbl": 80.22,
+    "wti_usd_bbl": 78.69,
+    "dubai_usd_bbl": 79.1,
+    "henry_hub_usd_mmbtu": 2.304,
+    "bdti_index_points": 1090.5,
+    "brent_wti_spread": 1.53
+  },
+  {
+    "date": "2026-09-22",
+    "brent_usd_bbl": 80.04,
+    "wti_usd_bbl": 78.47,
+    "dubai_usd_bbl": 78.93,
+    "henry_hub_usd_mmbtu": 2.352,
+    "bdti_index_points": 1098.7,
+    "brent_wti_spread": 1.57
+  },
+  {
+    "date": "2026-09-23",
+    "brent_usd_bbl": 80.13,
+    "wti_usd_bbl": 78.6,
+    "dubai_usd_bbl": 79.01,
+    "henry_hub_usd_mmbtu": 2.415,
+    "bdti_index_points": 1109.8,
+    "brent_wti_spread": 1.53
+  },
+  {
+    "date": "2026-09-24",
+    "brent_usd_bbl": 81.22,
+    "wti_usd_bbl": 79.58,
+    "dubai_usd_bbl": 80.03,
+    "henry_hub_usd_mmbtu": 2.447,
+    "bdti_index_points": 1137.4,
+    "brent_wti_spread": 1.64
+  },
+  {
+    "date": "2026-09-25",
+    "brent_usd_bbl": 80.5,
+    "wti_usd_bbl": 78.36,
+    "dubai_usd_bbl": 79.35,
+    "henry_hub_usd_mmbtu": 2.462,
+    "bdti_index_points": 1137.6,
+    "brent_wti_spread": 2.14
+  },
+  {
+    "date": "2026-09-26",
+    "brent_usd_bbl": 81.67,
+    "wti_usd_bbl": 79.59,
+    "dubai_usd_bbl": 80.45,
+    "henry_hub_usd_mmbtu": 2.464,
+    "bdti_index_points": 1147.4,
+    "brent_wti_spread": 2.08
+  },
+  {
+    "date": "2026-09-27",
+    "brent_usd_bbl": 81.83,
+    "wti_usd_bbl": 79.52,
+    "dubai_usd_bbl": 80.6,
+    "henry_hub_usd_mmbtu": 2.436,
+    "bdti_index_points": 1134.6,
+    "brent_wti_spread": 2.31
+  },
+  {
+    "date": "2026-09-28",
+    "brent_usd_bbl": 81.53,
+    "wti_usd_bbl": 79.15,
+    "dubai_usd_bbl": 80.32,
+    "henry_hub_usd_mmbtu": 2.371,
+    "bdti_index_points": 1133.8,
+    "brent_wti_spread": 2.38
+  },
+  {
+    "date": "2026-09-29",
+    "brent_usd_bbl": 81.65,
+    "wti_usd_bbl": 79.67,
+    "dubai_usd_bbl": 80.44,
+    "henry_hub_usd_mmbtu": 2.42,
+    "bdti_index_points": 1139.1,
+    "brent_wti_spread": 1.98
+  },
+  {
+    "date": "2026-09-30",
+    "brent_usd_bbl": 82.97,
+    "wti_usd_bbl": 80.79,
+    "dubai_usd_bbl": 81.67,
+    "henry_hub_usd_mmbtu": 2.322,
+    "bdti_index_points": 1170.9,
+    "brent_wti_spread": 2.18
+  },
+  {
+    "date": "2026-10-01",
+    "brent_usd_bbl": 82.56,
+    "wti_usd_bbl": 80.03,
+    "dubai_usd_bbl": 81.28,
+    "henry_hub_usd_mmbtu": 2.255,
+    "bdti_index_points": 1185.7,
+    "brent_wti_spread": 2.53
+  },
+  {
+    "date": "2026-10-02",
+    "brent_usd_bbl": 81.51,
+    "wti_usd_bbl": 78.86,
+    "dubai_usd_bbl": 80.29,
+    "henry_hub_usd_mmbtu": 2.237,
+    "bdti_index_points": 1165.9,
+    "brent_wti_spread": 2.65
+  },
+  {
+    "date": "2026-10-03",
+    "brent_usd_bbl": 82.0,
+    "wti_usd_bbl": 79.73,
+    "dubai_usd_bbl": 80.74,
+    "henry_hub_usd_mmbtu": 2.162,
+    "bdti_index_points": 1171.4,
+    "brent_wti_spread": 2.27
+  },
+  {
+    "date": "2026-10-04",
+    "brent_usd_bbl": 81.08,
+    "wti_usd_bbl": 78.93,
+    "dubai_usd_bbl": 79.88,
+    "henry_hub_usd_mmbtu": 2.131,
+    "bdti_index_points": 1143.2,
+    "brent_wti_spread": 2.15
+  },
+  {
+    "date": "2026-10-05",
+    "brent_usd_bbl": 82.42,
+    "wti_usd_bbl": 80.13,
+    "dubai_usd_bbl": 81.14,
+    "henry_hub_usd_mmbtu": 2.115,
+    "bdti_index_points": 1196.2,
+    "brent_wti_spread": 2.29
+  },
+  {
+    "date": "2026-10-06",
+    "brent_usd_bbl": 83.73,
+    "wti_usd_bbl": 80.74,
+    "dubai_usd_bbl": 82.37,
+    "henry_hub_usd_mmbtu": 2.088,
+    "bdti_index_points": 1195.5,
+    "brent_wti_spread": 2.99
+  },
+  {
+    "date": "2026-10-07",
+    "brent_usd_bbl": 84.07,
+    "wti_usd_bbl": 80.77,
+    "dubai_usd_bbl": 82.68,
+    "henry_hub_usd_mmbtu": 2.047,
+    "bdti_index_points": 1214.0,
+    "brent_wti_spread": 3.3
+  },
+  {
+    "date": "2026-10-08",
+    "brent_usd_bbl": 85.35,
+    "wti_usd_bbl": 82.14,
+    "dubai_usd_bbl": 83.87,
+    "henry_hub_usd_mmbtu": 1.979,
+    "bdti_index_points": 1236.9,
+    "brent_wti_spread": 3.21
+  },
+  {
+    "date": "2026-10-09",
+    "brent_usd_bbl": 83.84,
+    "wti_usd_bbl": 81.45,
+    "dubai_usd_bbl": 82.46,
+    "henry_hub_usd_mmbtu": 1.975,
+    "bdti_index_points": 1173.2,
+    "brent_wti_spread": 2.39
+  },
+  {
+    "date": "2026-10-10",
+    "brent_usd_bbl": 84.17,
+    "wti_usd_bbl": 82.52,
+    "dubai_usd_bbl": 82.77,
+    "henry_hub_usd_mmbtu": 1.952,
+    "bdti_index_points": 1158.7,
+    "brent_wti_spread": 1.65
+  },
+  {
+    "date": "2026-10-11",
+    "brent_usd_bbl": 84.4,
+    "wti_usd_bbl": 82.95,
+    "dubai_usd_bbl": 82.99,
+    "henry_hub_usd_mmbtu": 1.981,
+    "bdti_index_points": 1201.2,
+    "brent_wti_spread": 1.45
+  },
+  {
+    "date": "2026-10-12",
+    "brent_usd_bbl": 82.93,
+    "wti_usd_bbl": 81.68,
+    "dubai_usd_bbl": 81.61,
+    "henry_hub_usd_mmbtu": 1.955,
+    "bdti_index_points": 1132.7,
+    "brent_wti_spread": 1.25
+  },
+  {
+    "date": "2026-10-13",
+    "brent_usd_bbl": 82.77,
+    "wti_usd_bbl": 81.73,
+    "dubai_usd_bbl": 81.46,
+    "henry_hub_usd_mmbtu": 1.976,
+    "bdti_index_points": 1126.6,
+    "brent_wti_spread": 1.04
+  },
+  {
+    "date": "2026-10-14",
+    "brent_usd_bbl": 83.77,
+    "wti_usd_bbl": 82.71,
+    "dubai_usd_bbl": 82.39,
+    "henry_hub_usd_mmbtu": 2.009,
+    "bdti_index_points": 1153.0,
+    "brent_wti_spread": 1.06
+  },
+  {
+    "date": "2026-10-15",
+    "brent_usd_bbl": 83.88,
+    "wti_usd_bbl": 82.48,
+    "dubai_usd_bbl": 82.49,
+    "henry_hub_usd_mmbtu": 2.019,
+    "bdti_index_points": 1161.0,
+    "brent_wti_spread": 1.4
+  },
+  {
+    "date": "2026-10-16",
+    "brent_usd_bbl": 85.13,
+    "wti_usd_bbl": 83.84,
+    "dubai_usd_bbl": 83.66,
+    "henry_hub_usd_mmbtu": 1.978,
+    "bdti_index_points": 1211.6,
+    "brent_wti_spread": 1.29
+  },
+  {
+    "date": "2026-10-17",
+    "brent_usd_bbl": 85.72,
+    "wti_usd_bbl": 84.61,
+    "dubai_usd_bbl": 84.21,
+    "henry_hub_usd_mmbtu": 1.945,
+    "bdti_index_points": 1221.3,
+    "brent_wti_spread": 1.11
+  },
+  {
+    "date": "2026-10-18",
+    "brent_usd_bbl": 85.45,
+    "wti_usd_bbl": 84.09,
+    "dubai_usd_bbl": 83.95,
+    "henry_hub_usd_mmbtu": 1.945,
+    "bdti_index_points": 1187.2,
+    "brent_wti_spread": 1.36
+  },
+  {
+    "date": "2026-10-19",
+    "brent_usd_bbl": 84.09,
+    "wti_usd_bbl": 83.02,
+    "dubai_usd_bbl": 82.68,
+    "henry_hub_usd_mmbtu": 1.895,
+    "bdti_index_points": 1186.0,
+    "brent_wti_spread": 1.07
+  },
+  {
+    "date": "2026-10-20",
+    "brent_usd_bbl": 84.05,
+    "wti_usd_bbl": 82.7,
+    "dubai_usd_bbl": 82.64,
+    "henry_hub_usd_mmbtu": 1.926,
+    "bdti_index_points": 1164.7,
+    "brent_wti_spread": 1.35
+  },
+  {
+    "date": "2026-10-21",
+    "brent_usd_bbl": 85.09,
+    "wti_usd_bbl": 83.33,
+    "dubai_usd_bbl": 83.61,
+    "henry_hub_usd_mmbtu": 1.967,
+    "bdti_index_points": 1179.5,
+    "brent_wti_spread": 1.76
+  },
+  {
+    "date": "2026-10-22",
+    "brent_usd_bbl": 84.16,
+    "wti_usd_bbl": 82.87,
+    "dubai_usd_bbl": 82.74,
+    "henry_hub_usd_mmbtu": 2.01,
+    "bdti_index_points": 1146.6,
+    "brent_wti_spread": 1.29
+  },
+  {
+    "date": "2026-10-23",
+    "brent_usd_bbl": 83.87,
+    "wti_usd_bbl": 82.14,
+    "dubai_usd_bbl": 82.47,
+    "henry_hub_usd_mmbtu": 1.997,
+    "bdti_index_points": 1149.5,
+    "brent_wti_spread": 1.73
+  },
+  {
+    "date": "2026-10-24",
+    "brent_usd_bbl": 83.43,
+    "wti_usd_bbl": 81.57,
+    "dubai_usd_bbl": 82.06,
+    "henry_hub_usd_mmbtu": 1.932,
+    "bdti_index_points": 1148.5,
+    "brent_wti_spread": 1.86
+  },
+  {
+    "date": "2026-10-25",
+    "brent_usd_bbl": 82.65,
+    "wti_usd_bbl": 81.04,
+    "dubai_usd_bbl": 81.33,
+    "henry_hub_usd_mmbtu": 1.982,
+    "bdti_index_points": 1124.2,
+    "brent_wti_spread": 1.61
+  },
+  {
+    "date": "2026-10-26",
+    "brent_usd_bbl": 82.02,
+    "wti_usd_bbl": 80.37,
+    "dubai_usd_bbl": 80.74,
+    "henry_hub_usd_mmbtu": 1.982,
+    "bdti_index_points": 1092.6,
+    "brent_wti_spread": 1.65
+  },
+  {
+    "date": "2026-10-27",
+    "brent_usd_bbl": 81.51,
+    "wti_usd_bbl": 79.09,
+    "dubai_usd_bbl": 80.26,
+    "henry_hub_usd_mmbtu": 1.996,
+    "bdti_index_points": 1070.2,
+    "brent_wti_spread": 2.42
+  },
+  {
+    "date": "2026-10-28",
+    "brent_usd_bbl": 82.81,
+    "wti_usd_bbl": 80.15,
+    "dubai_usd_bbl": 81.48,
+    "henry_hub_usd_mmbtu": 2.001,
+    "bdti_index_points": 1105.3,
+    "brent_wti_spread": 2.66
+  },
+  {
+    "date": "2026-10-29",
+    "brent_usd_bbl": 82.83,
+    "wti_usd_bbl": 80.59,
+    "dubai_usd_bbl": 81.5,
+    "henry_hub_usd_mmbtu": 1.997,
+    "bdti_index_points": 1105.9,
+    "brent_wti_spread": 2.24
+  },
+  {
+    "date": "2026-10-30",
+    "brent_usd_bbl": 83.18,
+    "wti_usd_bbl": 80.89,
+    "dubai_usd_bbl": 81.83,
+    "henry_hub_usd_mmbtu": 2.022,
+    "bdti_index_points": 1097.8,
+    "brent_wti_spread": 2.29
+  },
+  {
+    "date": "2026-10-31",
+    "brent_usd_bbl": 83.73,
+    "wti_usd_bbl": 80.87,
+    "dubai_usd_bbl": 82.35,
+    "henry_hub_usd_mmbtu": 2.009,
+    "bdti_index_points": 1095.8,
+    "brent_wti_spread": 2.86
+  },
+  {
+    "date": "2026-11-01",
+    "brent_usd_bbl": 83.06,
+    "wti_usd_bbl": 80.19,
+    "dubai_usd_bbl": 81.72,
+    "henry_hub_usd_mmbtu": 2.008,
+    "bdti_index_points": 1083.4,
+    "brent_wti_spread": 2.87
+  },
+  {
+    "date": "2026-11-02",
+    "brent_usd_bbl": 81.64,
+    "wti_usd_bbl": 79.34,
+    "dubai_usd_bbl": 80.39,
+    "henry_hub_usd_mmbtu": 2.005,
+    "bdti_index_points": 1044.3,
+    "brent_wti_spread": 2.3
+  },
+  {
+    "date": "2026-11-03",
+    "brent_usd_bbl": 81.06,
+    "wti_usd_bbl": 79.06,
+    "dubai_usd_bbl": 79.85,
+    "henry_hub_usd_mmbtu": 1.958,
+    "bdti_index_points": 1028.4,
+    "brent_wti_spread": 2.0
+  },
+  {
+    "date": "2026-11-04",
+    "brent_usd_bbl": 81.4,
+    "wti_usd_bbl": 79.21,
+    "dubai_usd_bbl": 80.16,
+    "henry_hub_usd_mmbtu": 1.922,
+    "bdti_index_points": 1018.9,
+    "brent_wti_spread": 2.19
+  },
+  {
+    "date": "2026-11-05",
+    "brent_usd_bbl": 81.96,
+    "wti_usd_bbl": 79.77,
+    "dubai_usd_bbl": 80.68,
+    "henry_hub_usd_mmbtu": 1.961,
+    "bdti_index_points": 1045.8,
+    "brent_wti_spread": 2.19
+  },
+  {
+    "date": "2026-11-06",
+    "brent_usd_bbl": 83.24,
+    "wti_usd_bbl": 80.51,
+    "dubai_usd_bbl": 81.88,
+    "henry_hub_usd_mmbtu": 1.987,
+    "bdti_index_points": 1058.4,
+    "brent_wti_spread": 2.73
+  },
+  {
+    "date": "2026-11-07",
+    "brent_usd_bbl": 82.16,
+    "wti_usd_bbl": 79.14,
+    "dubai_usd_bbl": 80.87,
+    "henry_hub_usd_mmbtu": 1.973,
+    "bdti_index_points": 1051.1,
+    "brent_wti_spread": 3.02
+  },
+  {
+    "date": "2026-11-08",
+    "brent_usd_bbl": 82.75,
+    "wti_usd_bbl": 79.92,
+    "dubai_usd_bbl": 81.42,
+    "henry_hub_usd_mmbtu": 1.907,
+    "bdti_index_points": 1094.1,
+    "brent_wti_spread": 2.83
+  },
+  {
+    "date": "2026-11-09",
+    "brent_usd_bbl": 83.04,
+    "wti_usd_bbl": 80.56,
+    "dubai_usd_bbl": 81.69,
+    "henry_hub_usd_mmbtu": 1.92,
+    "bdti_index_points": 1103.1,
+    "brent_wti_spread": 2.48
+  },
+  {
+    "date": "2026-11-10",
+    "brent_usd_bbl": 81.72,
+    "wti_usd_bbl": 79.23,
+    "dubai_usd_bbl": 80.45,
+    "henry_hub_usd_mmbtu": 1.807,
+    "bdti_index_points": 1063.9,
+    "brent_wti_spread": 2.49
+  },
+  {
+    "date": "2026-11-11",
+    "brent_usd_bbl": 80.36,
+    "wti_usd_bbl": 77.98,
+    "dubai_usd_bbl": 79.18,
+    "henry_hub_usd_mmbtu": 1.82,
+    "bdti_index_points": 1026.2,
+    "brent_wti_spread": 2.38
+  },
+  {
+    "date": "2026-11-12",
+    "brent_usd_bbl": 80.42,
+    "wti_usd_bbl": 77.88,
+    "dubai_usd_bbl": 79.24,
+    "henry_hub_usd_mmbtu": 1.865,
+    "bdti_index_points": 1010.0,
+    "brent_wti_spread": 2.54
+  },
+  {
+    "date": "2026-11-13",
+    "brent_usd_bbl": 80.79,
+    "wti_usd_bbl": 77.63,
+    "dubai_usd_bbl": 79.59,
+    "henry_hub_usd_mmbtu": 1.88,
+    "bdti_index_points": 1020.1,
+    "brent_wti_spread": 3.16
+  },
+  {
+    "date": "2026-11-14",
+    "brent_usd_bbl": 80.48,
+    "wti_usd_bbl": 77.39,
+    "dubai_usd_bbl": 79.3,
+    "henry_hub_usd_mmbtu": 1.9,
+    "bdti_index_points": 1008.0,
+    "brent_wti_spread": 3.09
+  },
+  {
+    "date": "2026-11-15",
+    "brent_usd_bbl": 80.65,
+    "wti_usd_bbl": 78.05,
+    "dubai_usd_bbl": 79.46,
+    "henry_hub_usd_mmbtu": 1.959,
+    "bdti_index_points": 1030.8,
+    "brent_wti_spread": 2.6
+  },
+  {
+    "date": "2026-11-16",
+    "brent_usd_bbl": 79.93,
+    "wti_usd_bbl": 77.67,
+    "dubai_usd_bbl": 78.79,
+    "henry_hub_usd_mmbtu": 1.967,
+    "bdti_index_points": 1009.2,
+    "brent_wti_spread": 2.26
+  },
+  {
+    "date": "2026-11-17",
+    "brent_usd_bbl": 79.9,
+    "wti_usd_bbl": 77.95,
+    "dubai_usd_bbl": 78.76,
+    "henry_hub_usd_mmbtu": 1.958,
+    "bdti_index_points": 996.4,
+    "brent_wti_spread": 1.95
+  },
+  {
+    "date": "2026-11-18",
+    "brent_usd_bbl": 79.32,
+    "wti_usd_bbl": 77.49,
+    "dubai_usd_bbl": 78.22,
+    "henry_hub_usd_mmbtu": 1.923,
+    "bdti_index_points": 975.2,
+    "brent_wti_spread": 1.83
+  },
+  {
+    "date": "2026-11-19",
+    "brent_usd_bbl": 79.26,
+    "wti_usd_bbl": 77.4,
+    "dubai_usd_bbl": 78.16,
+    "henry_hub_usd_mmbtu": 1.837,
+    "bdti_index_points": 961.2,
+    "brent_wti_spread": 1.86
+  },
+  {
+    "date": "2026-11-20",
+    "brent_usd_bbl": 79.3,
+    "wti_usd_bbl": 77.67,
+    "dubai_usd_bbl": 78.2,
+    "henry_hub_usd_mmbtu": 1.84,
+    "bdti_index_points": 954.1,
+    "brent_wti_spread": 1.63
+  },
+  {
+    "date": "2026-11-21",
+    "brent_usd_bbl": 78.32,
+    "wti_usd_bbl": 76.69,
+    "dubai_usd_bbl": 77.29,
+    "henry_hub_usd_mmbtu": 1.856,
+    "bdti_index_points": 944.2,
+    "brent_wti_spread": 1.63
+  },
+  {
+    "date": "2026-11-22",
+    "brent_usd_bbl": 78.72,
+    "wti_usd_bbl": 76.67,
+    "dubai_usd_bbl": 77.66,
+    "henry_hub_usd_mmbtu": 1.856,
+    "bdti_index_points": 971.8,
+    "brent_wti_spread": 2.05
+  },
+  {
+    "date": "2026-11-23",
+    "brent_usd_bbl": 79.27,
+    "wti_usd_bbl": 77.2,
+    "dubai_usd_bbl": 78.18,
+    "henry_hub_usd_mmbtu": 1.853,
+    "bdti_index_points": 976.3,
+    "brent_wti_spread": 2.07
+  },
+  {
+    "date": "2026-11-24",
+    "brent_usd_bbl": 79.24,
+    "wti_usd_bbl": 77.33,
+    "dubai_usd_bbl": 78.15,
+    "henry_hub_usd_mmbtu": 1.806,
+    "bdti_index_points": 965.4,
+    "brent_wti_spread": 1.91
+  },
+  {
+    "date": "2026-11-25",
+    "brent_usd_bbl": 78.94,
+    "wti_usd_bbl": 76.63,
+    "dubai_usd_bbl": 77.87,
+    "henry_hub_usd_mmbtu": 1.787,
+    "bdti_index_points": 953.2,
+    "brent_wti_spread": 2.31
+  },
+  {
+    "date": "2026-11-26",
+    "brent_usd_bbl": 78.89,
+    "wti_usd_bbl": 76.75,
+    "dubai_usd_bbl": 77.83,
+    "henry_hub_usd_mmbtu": 1.803,
+    "bdti_index_points": 951.5,
+    "brent_wti_spread": 2.14
+  },
+  {
+    "date": "2026-11-27",
+    "brent_usd_bbl": 79.43,
+    "wti_usd_bbl": 77.03,
+    "dubai_usd_bbl": 78.34,
+    "henry_hub_usd_mmbtu": 1.827,
+    "bdti_index_points": 951.3,
+    "brent_wti_spread": 2.4
+  },
+  {
+    "date": "2026-11-28",
+    "brent_usd_bbl": 80.89,
+    "wti_usd_bbl": 78.27,
+    "dubai_usd_bbl": 79.71,
+    "henry_hub_usd_mmbtu": 1.829,
+    "bdti_index_points": 978.3,
+    "brent_wti_spread": 2.62
+  },
+  {
+    "date": "2026-11-29",
+    "brent_usd_bbl": 80.78,
+    "wti_usd_bbl": 78.1,
+    "dubai_usd_bbl": 79.61,
+    "henry_hub_usd_mmbtu": 1.801,
+    "bdti_index_points": 966.8,
+    "brent_wti_spread": 2.68
+  }
+]

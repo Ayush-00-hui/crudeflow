@@ -1,0 +1,38 @@
+[
+  {
+    "event_id": "GEO-2026-001",
+    "date": "2026-11-29T17:04:59.970768+00:00",
+    "region": "Red Sea / Gulf of Aden",
+    "source": "UKMTO",
+    "threat_category": "MISSILE_DRONE",
+    "details": "Anti-ship missile strike targeted commercial tanker 28nm NE of Bab el-Mandeb.",
+    "impact_rating": "CRITICAL"
+  },
+  {
+    "event_id": "GEO-2026-002",
+    "date": "2026-11-27T17:04:59.970768+00:00",
+    "region": "Strait of Hormuz",
+    "source": "US 5th Fleet",
+    "threat_category": "NAVAL_EXERCISE",
+    "details": "IRGC live-fire naval gunnery announced within 15nm of outbound tanker lane.",
+    "impact_rating": "ELEVATED"
+  },
+  {
+    "event_id": "GEO-2026-003",
+    "date": "2026-11-25T17:04:59.970768+00:00",
+    "region": "Baltic Sea (Gotland corridor)",
+    "source": "HELCOM / EU Sanctions Taskforce",
+    "threat_category": "DARK_FLEET",
+    "details": "Cluster of 4 shadow fleet tankers detected executing unmonitored STS crude transfers.",
+    "impact_rating": "WARNING"
+  },
+  {
+    "event_id": "GEO-2026-004",
+    "date": "2026-11-22T17:04:59.970768+00:00",
+    "region": "Black Sea / Bosporus",
+    "source": "DGMMA Turkey",
+    "threat_category": "INSPECTION_DELAY",
+    "details": "Enhanced P&I insurance documentation checks delaying Russian crude voyages.",
+    "impact_rating": "MODERATE"
+  }
+]

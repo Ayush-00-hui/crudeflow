@@ -1,0 +1,37 @@
+{
+  "model_version": "v3.2.0-optimized",
+  "trained_at": "2026-11-23T15:45:00Z",
+  "anomaly_detector": {
+    "algorithm": "IsolationForest",
+    "n_estimators": 100,
+    "max_samples": 256,
+    "contamination": 0.331,
+    "optimal_threshold": -0.0001,
+    "feature_names": [
+      "speed_kn",
+      "speed_ratio",
+      "excess_speed_kn",
+      "corridor_dist_nm",
+      "transponder_gap_hours",
+      "sts_loitering_score",
+      "flag_risk_weight",
+      "cargo_density"
+    ],
+    "sample_count": 450,
+    "roc_auc_score": 0.991,
+    "precision_anomaly": 0.933,
+    "recall_anomaly": 0.94,
+    "f1_anomaly": 0.936,
+    "accuracy": 0.958
+  },
+  "queue_forecaster": {
+    "algorithm": "RidgeRegression",
+    "r2_score": 0.853,
+    "mae_hours": 2.86,
+    "features": [
+      "vessels_in_queue",
+      "queue_pressure_ratio",
+      "daily_throughput_mbbd"
+    ]
+  }
+}

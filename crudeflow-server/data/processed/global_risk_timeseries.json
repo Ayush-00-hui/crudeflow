@@ -1,0 +1,1172 @@
+[
+  {
+    "date": "2026-09-01",
+    "brent_usd": 84.4,
+    "bdti_points": 1151.2,
+    "pillars": {
+      "geopolitical": 56.3,
+      "chokepoint": 60.1,
+      "supply": 35.3,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.1
+  },
+  {
+    "date": "2026-09-02",
+    "brent_usd": 83.21,
+    "bdti_points": 1136.8,
+    "pillars": {
+      "geopolitical": 54.9,
+      "chokepoint": 58.9,
+      "supply": 35.9,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.5
+  },
+  {
+    "date": "2026-09-03",
+    "brent_usd": 84.4,
+    "bdti_points": 1185.1,
+    "pillars": {
+      "geopolitical": 56.3,
+      "chokepoint": 62.8,
+      "supply": 35.3,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.8
+  },
+  {
+    "date": "2026-09-04",
+    "brent_usd": 82.87,
+    "bdti_points": 1141.4,
+    "pillars": {
+      "geopolitical": 54.4,
+      "chokepoint": 59.3,
+      "supply": 36.1,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.5
+  },
+  {
+    "date": "2026-09-05",
+    "brent_usd": 82.63,
+    "bdti_points": 1141.3,
+    "pillars": {
+      "geopolitical": 54.2,
+      "chokepoint": 59.3,
+      "supply": 36.2,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.5
+  },
+  {
+    "date": "2026-09-06",
+    "brent_usd": 82.56,
+    "bdti_points": 1152.7,
+    "pillars": {
+      "geopolitical": 54.1,
+      "chokepoint": 60.2,
+      "supply": 36.2,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.7
+  },
+  {
+    "date": "2026-09-07",
+    "brent_usd": 80.62,
+    "bdti_points": 1109.2,
+    "pillars": {
+      "geopolitical": 51.7,
+      "chokepoint": 56.7,
+      "supply": 37.2,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.3
+  },
+  {
+    "date": "2026-09-08",
+    "brent_usd": 82.18,
+    "bdti_points": 1143.3,
+    "pillars": {
+      "geopolitical": 53.6,
+      "chokepoint": 59.5,
+      "supply": 36.4,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.4
+  },
+  {
+    "date": "2026-09-09",
+    "brent_usd": 82.14,
+    "bdti_points": 1137.8,
+    "pillars": {
+      "geopolitical": 53.6,
+      "chokepoint": 59.0,
+      "supply": 36.4,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.3
+  },
+  {
+    "date": "2026-09-10",
+    "brent_usd": 82.62,
+    "bdti_points": 1138.9,
+    "pillars": {
+      "geopolitical": 54.1,
+      "chokepoint": 59.1,
+      "supply": 36.2,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.4
+  },
+  {
+    "date": "2026-09-11",
+    "brent_usd": 83.47,
+    "bdti_points": 1150.9,
+    "pillars": {
+      "geopolitical": 55.2,
+      "chokepoint": 60.1,
+      "supply": 35.8,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.9
+  },
+  {
+    "date": "2026-09-12",
+    "brent_usd": 82.95,
+    "bdti_points": 1137.7,
+    "pillars": {
+      "geopolitical": 54.5,
+      "chokepoint": 59.0,
+      "supply": 36.0,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.5
+  },
+  {
+    "date": "2026-09-13",
+    "brent_usd": 82.75,
+    "bdti_points": 1148.5,
+    "pillars": {
+      "geopolitical": 54.3,
+      "chokepoint": 59.9,
+      "supply": 36.1,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.6
+  },
+  {
+    "date": "2026-09-14",
+    "brent_usd": 81.47,
+    "bdti_points": 1124.6,
+    "pillars": {
+      "geopolitical": 52.8,
+      "chokepoint": 58.0,
+      "supply": 36.8,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.9
+  },
+  {
+    "date": "2026-09-15",
+    "brent_usd": 80.62,
+    "bdti_points": 1141.0,
+    "pillars": {
+      "geopolitical": 51.7,
+      "chokepoint": 59.3,
+      "supply": 37.2,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.9
+  },
+  {
+    "date": "2026-09-16",
+    "brent_usd": 80.48,
+    "bdti_points": 1125.3,
+    "pillars": {
+      "geopolitical": 51.6,
+      "chokepoint": 58.0,
+      "supply": 37.3,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.6
+  },
+  {
+    "date": "2026-09-17",
+    "brent_usd": 78.4,
+    "bdti_points": 1096.2,
+    "pillars": {
+      "geopolitical": 49.1,
+      "chokepoint": 55.7,
+      "supply": 38.3,
+      "demand": 39.8,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.5
+  },
+  {
+    "date": "2026-09-18",
+    "brent_usd": 79.32,
+    "bdti_points": 1082.1,
+    "pillars": {
+      "geopolitical": 50.2,
+      "chokepoint": 54.6,
+      "supply": 37.8,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.4
+  },
+  {
+    "date": "2026-09-19",
+    "brent_usd": 78.87,
+    "bdti_points": 1068.0,
+    "pillars": {
+      "geopolitical": 49.6,
+      "chokepoint": 53.4,
+      "supply": 38.1,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.0
+  },
+  {
+    "date": "2026-09-20",
+    "brent_usd": 79.35,
+    "bdti_points": 1083.7,
+    "pillars": {
+      "geopolitical": 50.2,
+      "chokepoint": 54.7,
+      "supply": 37.8,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.4
+  },
+  {
+    "date": "2026-09-21",
+    "brent_usd": 80.22,
+    "bdti_points": 1090.5,
+    "pillars": {
+      "geopolitical": 51.3,
+      "chokepoint": 55.2,
+      "supply": 37.4,
+      "demand": 40.0,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.8
+  },
+  {
+    "date": "2026-09-22",
+    "brent_usd": 80.04,
+    "bdti_points": 1098.7,
+    "pillars": {
+      "geopolitical": 51.0,
+      "chokepoint": 55.9,
+      "supply": 37.5,
+      "demand": 40.0,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.9
+  },
+  {
+    "date": "2026-09-23",
+    "brent_usd": 80.13,
+    "bdti_points": 1109.8,
+    "pillars": {
+      "geopolitical": 51.2,
+      "chokepoint": 56.8,
+      "supply": 37.4,
+      "demand": 40.0,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.2
+  },
+  {
+    "date": "2026-09-24",
+    "brent_usd": 81.22,
+    "bdti_points": 1137.4,
+    "pillars": {
+      "geopolitical": 52.5,
+      "chokepoint": 59.0,
+      "supply": 36.9,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.0
+  },
+  {
+    "date": "2026-09-25",
+    "brent_usd": 80.5,
+    "bdti_points": 1137.6,
+    "pillars": {
+      "geopolitical": 51.6,
+      "chokepoint": 59.0,
+      "supply": 37.2,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.8
+  },
+  {
+    "date": "2026-09-26",
+    "brent_usd": 81.67,
+    "bdti_points": 1147.4,
+    "pillars": {
+      "geopolitical": 53.0,
+      "chokepoint": 59.8,
+      "supply": 36.7,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.4
+  },
+  {
+    "date": "2026-09-27",
+    "brent_usd": 81.83,
+    "bdti_points": 1134.6,
+    "pillars": {
+      "geopolitical": 53.2,
+      "chokepoint": 58.8,
+      "supply": 36.6,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.1
+  },
+  {
+    "date": "2026-09-28",
+    "brent_usd": 81.53,
+    "bdti_points": 1133.8,
+    "pillars": {
+      "geopolitical": 52.8,
+      "chokepoint": 58.7,
+      "supply": 36.7,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.0
+  },
+  {
+    "date": "2026-09-29",
+    "brent_usd": 81.65,
+    "bdti_points": 1139.1,
+    "pillars": {
+      "geopolitical": 53.0,
+      "chokepoint": 59.1,
+      "supply": 36.7,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.2
+  },
+  {
+    "date": "2026-09-30",
+    "brent_usd": 82.97,
+    "bdti_points": 1170.9,
+    "pillars": {
+      "geopolitical": 54.6,
+      "chokepoint": 61.7,
+      "supply": 36.0,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.2
+  },
+  {
+    "date": "2026-10-01",
+    "brent_usd": 82.56,
+    "bdti_points": 1185.7,
+    "pillars": {
+      "geopolitical": 54.1,
+      "chokepoint": 62.9,
+      "supply": 36.2,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.4
+  },
+  {
+    "date": "2026-10-02",
+    "brent_usd": 81.51,
+    "bdti_points": 1165.9,
+    "pillars": {
+      "geopolitical": 52.8,
+      "chokepoint": 61.3,
+      "supply": 36.7,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.7
+  },
+  {
+    "date": "2026-10-03",
+    "brent_usd": 82.0,
+    "bdti_points": 1171.4,
+    "pillars": {
+      "geopolitical": 53.4,
+      "chokepoint": 61.7,
+      "supply": 36.5,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.9
+  },
+  {
+    "date": "2026-10-04",
+    "brent_usd": 81.08,
+    "bdti_points": 1143.2,
+    "pillars": {
+      "geopolitical": 52.3,
+      "chokepoint": 59.5,
+      "supply": 37.0,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.1
+  },
+  {
+    "date": "2026-10-05",
+    "brent_usd": 82.42,
+    "bdti_points": 1196.2,
+    "pillars": {
+      "geopolitical": 53.9,
+      "chokepoint": 63.7,
+      "supply": 36.3,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.6
+  },
+  {
+    "date": "2026-10-06",
+    "brent_usd": 83.73,
+    "bdti_points": 1195.5,
+    "pillars": {
+      "geopolitical": 55.5,
+      "chokepoint": 63.6,
+      "supply": 35.6,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.9
+  },
+  {
+    "date": "2026-10-07",
+    "brent_usd": 84.07,
+    "bdti_points": 1214.0,
+    "pillars": {
+      "geopolitical": 55.9,
+      "chokepoint": 65.1,
+      "supply": 35.5,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 48.3
+  },
+  {
+    "date": "2026-10-08",
+    "brent_usd": 85.35,
+    "bdti_points": 1236.9,
+    "pillars": {
+      "geopolitical": 57.4,
+      "chokepoint": 67.0,
+      "supply": 34.8,
+      "demand": 40.7,
+      "weather": 25.0
+    },
+    "composite_risk_score": 49.2
+  },
+  {
+    "date": "2026-10-09",
+    "brent_usd": 83.84,
+    "bdti_points": 1173.2,
+    "pillars": {
+      "geopolitical": 55.6,
+      "chokepoint": 61.9,
+      "supply": 35.6,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.5
+  },
+  {
+    "date": "2026-10-10",
+    "brent_usd": 84.17,
+    "bdti_points": 1158.7,
+    "pillars": {
+      "geopolitical": 56.0,
+      "chokepoint": 60.7,
+      "supply": 35.4,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.2
+  },
+  {
+    "date": "2026-10-11",
+    "brent_usd": 84.4,
+    "bdti_points": 1201.2,
+    "pillars": {
+      "geopolitical": 56.3,
+      "chokepoint": 64.1,
+      "supply": 35.3,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 48.2
+  },
+  {
+    "date": "2026-10-12",
+    "brent_usd": 82.93,
+    "bdti_points": 1132.7,
+    "pillars": {
+      "geopolitical": 54.5,
+      "chokepoint": 58.6,
+      "supply": 36.0,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.4
+  },
+  {
+    "date": "2026-10-13",
+    "brent_usd": 82.77,
+    "bdti_points": 1126.6,
+    "pillars": {
+      "geopolitical": 54.3,
+      "chokepoint": 58.1,
+      "supply": 36.1,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.2
+  },
+  {
+    "date": "2026-10-14",
+    "brent_usd": 83.77,
+    "bdti_points": 1153.0,
+    "pillars": {
+      "geopolitical": 55.5,
+      "chokepoint": 60.2,
+      "supply": 35.6,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.0
+  },
+  {
+    "date": "2026-10-15",
+    "brent_usd": 83.88,
+    "bdti_points": 1161.0,
+    "pillars": {
+      "geopolitical": 55.7,
+      "chokepoint": 60.9,
+      "supply": 35.6,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.2
+  },
+  {
+    "date": "2026-10-16",
+    "brent_usd": 85.13,
+    "bdti_points": 1211.6,
+    "pillars": {
+      "geopolitical": 57.2,
+      "chokepoint": 64.9,
+      "supply": 34.9,
+      "demand": 40.6,
+      "weather": 25.0
+    },
+    "composite_risk_score": 48.6
+  },
+  {
+    "date": "2026-10-17",
+    "brent_usd": 85.72,
+    "bdti_points": 1221.3,
+    "pillars": {
+      "geopolitical": 57.9,
+      "chokepoint": 65.7,
+      "supply": 34.6,
+      "demand": 40.7,
+      "weather": 25.0
+    },
+    "composite_risk_score": 48.9
+  },
+  {
+    "date": "2026-10-18",
+    "brent_usd": 85.45,
+    "bdti_points": 1187.2,
+    "pillars": {
+      "geopolitical": 57.5,
+      "chokepoint": 63.0,
+      "supply": 34.8,
+      "demand": 40.7,
+      "weather": 25.0
+    },
+    "composite_risk_score": 48.1
+  },
+  {
+    "date": "2026-10-19",
+    "brent_usd": 84.09,
+    "bdti_points": 1186.0,
+    "pillars": {
+      "geopolitical": 55.9,
+      "chokepoint": 62.9,
+      "supply": 35.5,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.8
+  },
+  {
+    "date": "2026-10-20",
+    "brent_usd": 84.05,
+    "bdti_points": 1164.7,
+    "pillars": {
+      "geopolitical": 55.9,
+      "chokepoint": 61.2,
+      "supply": 35.5,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.3
+  },
+  {
+    "date": "2026-10-21",
+    "brent_usd": 85.09,
+    "bdti_points": 1179.5,
+    "pillars": {
+      "geopolitical": 57.1,
+      "chokepoint": 62.4,
+      "supply": 35.0,
+      "demand": 40.6,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.9
+  },
+  {
+    "date": "2026-10-22",
+    "brent_usd": 84.16,
+    "bdti_points": 1146.6,
+    "pillars": {
+      "geopolitical": 56.0,
+      "chokepoint": 59.7,
+      "supply": 35.4,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.0
+  },
+  {
+    "date": "2026-10-23",
+    "brent_usd": 83.87,
+    "bdti_points": 1149.5,
+    "pillars": {
+      "geopolitical": 55.6,
+      "chokepoint": 60.0,
+      "supply": 35.6,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 47.0
+  },
+  {
+    "date": "2026-10-24",
+    "brent_usd": 83.43,
+    "bdti_points": 1148.5,
+    "pillars": {
+      "geopolitical": 55.1,
+      "chokepoint": 59.9,
+      "supply": 35.8,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.8
+  },
+  {
+    "date": "2026-10-25",
+    "brent_usd": 82.65,
+    "bdti_points": 1124.2,
+    "pillars": {
+      "geopolitical": 54.2,
+      "chokepoint": 57.9,
+      "supply": 36.2,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 46.1
+  },
+  {
+    "date": "2026-10-26",
+    "brent_usd": 82.02,
+    "bdti_points": 1092.6,
+    "pillars": {
+      "geopolitical": 53.4,
+      "chokepoint": 55.4,
+      "supply": 36.5,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.3
+  },
+  {
+    "date": "2026-10-27",
+    "brent_usd": 81.51,
+    "bdti_points": 1070.2,
+    "pillars": {
+      "geopolitical": 52.8,
+      "chokepoint": 53.6,
+      "supply": 36.7,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.7
+  },
+  {
+    "date": "2026-10-28",
+    "brent_usd": 82.81,
+    "bdti_points": 1105.3,
+    "pillars": {
+      "geopolitical": 54.4,
+      "chokepoint": 56.4,
+      "supply": 36.1,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.8
+  },
+  {
+    "date": "2026-10-29",
+    "brent_usd": 82.83,
+    "bdti_points": 1105.9,
+    "pillars": {
+      "geopolitical": 54.4,
+      "chokepoint": 56.5,
+      "supply": 36.1,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.8
+  },
+  {
+    "date": "2026-10-30",
+    "brent_usd": 83.18,
+    "bdti_points": 1097.8,
+    "pillars": {
+      "geopolitical": 54.8,
+      "chokepoint": 55.8,
+      "supply": 35.9,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.7
+  },
+  {
+    "date": "2026-10-31",
+    "brent_usd": 83.73,
+    "bdti_points": 1095.8,
+    "pillars": {
+      "geopolitical": 55.5,
+      "chokepoint": 55.7,
+      "supply": 35.6,
+      "demand": 40.5,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.8
+  },
+  {
+    "date": "2026-11-01",
+    "brent_usd": 83.06,
+    "bdti_points": 1083.4,
+    "pillars": {
+      "geopolitical": 54.7,
+      "chokepoint": 54.7,
+      "supply": 36.0,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.4
+  },
+  {
+    "date": "2026-11-02",
+    "brent_usd": 81.64,
+    "bdti_points": 1044.3,
+    "pillars": {
+      "geopolitical": 53.0,
+      "chokepoint": 51.5,
+      "supply": 36.7,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.2
+  },
+  {
+    "date": "2026-11-03",
+    "brent_usd": 81.06,
+    "bdti_points": 1028.4,
+    "pillars": {
+      "geopolitical": 52.3,
+      "chokepoint": 50.3,
+      "supply": 37.0,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 43.7
+  },
+  {
+    "date": "2026-11-04",
+    "brent_usd": 81.4,
+    "bdti_points": 1018.9,
+    "pillars": {
+      "geopolitical": 52.7,
+      "chokepoint": 49.5,
+      "supply": 36.8,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 43.6
+  },
+  {
+    "date": "2026-11-05",
+    "brent_usd": 81.96,
+    "bdti_points": 1045.8,
+    "pillars": {
+      "geopolitical": 53.4,
+      "chokepoint": 51.7,
+      "supply": 36.5,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.3
+  },
+  {
+    "date": "2026-11-06",
+    "brent_usd": 83.24,
+    "bdti_points": 1058.4,
+    "pillars": {
+      "geopolitical": 54.9,
+      "chokepoint": 52.7,
+      "supply": 35.9,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.9
+  },
+  {
+    "date": "2026-11-07",
+    "brent_usd": 82.16,
+    "bdti_points": 1051.1,
+    "pillars": {
+      "geopolitical": 53.6,
+      "chokepoint": 52.1,
+      "supply": 36.4,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.5
+  },
+  {
+    "date": "2026-11-08",
+    "brent_usd": 82.75,
+    "bdti_points": 1094.1,
+    "pillars": {
+      "geopolitical": 54.3,
+      "chokepoint": 55.5,
+      "supply": 36.1,
+      "demand": 40.3,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.5
+  },
+  {
+    "date": "2026-11-09",
+    "brent_usd": 83.04,
+    "bdti_points": 1103.1,
+    "pillars": {
+      "geopolitical": 54.6,
+      "chokepoint": 56.2,
+      "supply": 36.0,
+      "demand": 40.4,
+      "weather": 25.0
+    },
+    "composite_risk_score": 45.8
+  },
+  {
+    "date": "2026-11-10",
+    "brent_usd": 81.72,
+    "bdti_points": 1063.9,
+    "pillars": {
+      "geopolitical": 53.1,
+      "chokepoint": 53.1,
+      "supply": 36.6,
+      "demand": 40.2,
+      "weather": 25.0
+    },
+    "composite_risk_score": 44.6
+  },
+  {
+    "date": "2026-11-11",
+    "brent_usd": 80.36,
+    "bdti_points": 1026.2,
+    "pillars": {
+      "geopolitical": 51.4,
+      "chokepoint": 50.1,
+      "supply": 37.3,
+      "demand": 40.0,
+      "weather": 25.0
+    },
+    "composite_risk_score": 43.5
+  },
+  {
+    "date": "2026-11-12",
+    "brent_usd": 80.42,
+    "bdti_points": 1010.0,
+    "pillars": {
+      "geopolitical": 51.5,
+      "chokepoint": 48.8,
+      "supply": 37.3,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 43.2
+  },
+  {
+    "date": "2026-11-13",
+    "brent_usd": 80.79,
+    "bdti_points": 1020.1,
+    "pillars": {
+      "geopolitical": 51.9,
+      "chokepoint": 49.6,
+      "supply": 37.1,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 43.5
+  },
+  {
+    "date": "2026-11-14",
+    "brent_usd": 80.48,
+    "bdti_points": 1008.0,
+    "pillars": {
+      "geopolitical": 51.6,
+      "chokepoint": 48.6,
+      "supply": 37.3,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 43.2
+  },
+  {
+    "date": "2026-11-15",
+    "brent_usd": 80.65,
+    "bdti_points": 1030.8,
+    "pillars": {
+      "geopolitical": 51.8,
+      "chokepoint": 50.5,
+      "supply": 37.2,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 43.7
+  },
+  {
+    "date": "2026-11-16",
+    "brent_usd": 79.93,
+    "bdti_points": 1009.2,
+    "pillars": {
+      "geopolitical": 50.9,
+      "chokepoint": 48.7,
+      "supply": 37.5,
+      "demand": 40.0,
+      "weather": 25.0
+    },
+    "composite_risk_score": 43.0
+  },
+  {
+    "date": "2026-11-17",
+    "brent_usd": 79.9,
+    "bdti_points": 996.4,
+    "pillars": {
+      "geopolitical": 50.9,
+      "chokepoint": 47.7,
+      "supply": 37.5,
+      "demand": 40.0,
+      "weather": 25.0
+    },
+    "composite_risk_score": 42.8
+  },
+  {
+    "date": "2026-11-18",
+    "brent_usd": 79.32,
+    "bdti_points": 975.2,
+    "pillars": {
+      "geopolitical": 50.2,
+      "chokepoint": 46.0,
+      "supply": 37.8,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 42.2
+  },
+  {
+    "date": "2026-11-19",
+    "brent_usd": 79.26,
+    "bdti_points": 961.2,
+    "pillars": {
+      "geopolitical": 50.1,
+      "chokepoint": 44.9,
+      "supply": 37.9,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 41.9
+  },
+  {
+    "date": "2026-11-20",
+    "brent_usd": 79.3,
+    "bdti_points": 954.1,
+    "pillars": {
+      "geopolitical": 50.2,
+      "chokepoint": 44.3,
+      "supply": 37.9,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 41.7
+  },
+  {
+    "date": "2026-11-21",
+    "brent_usd": 78.32,
+    "bdti_points": 944.2,
+    "pillars": {
+      "geopolitical": 49.0,
+      "chokepoint": 43.5,
+      "supply": 38.3,
+      "demand": 39.8,
+      "weather": 25.0
+    },
+    "composite_risk_score": 41.3
+  },
+  {
+    "date": "2026-11-22",
+    "brent_usd": 78.72,
+    "bdti_points": 971.8,
+    "pillars": {
+      "geopolitical": 49.5,
+      "chokepoint": 45.7,
+      "supply": 38.1,
+      "demand": 39.8,
+      "weather": 25.0
+    },
+    "composite_risk_score": 41.9
+  },
+  {
+    "date": "2026-11-23",
+    "brent_usd": 79.27,
+    "bdti_points": 976.3,
+    "pillars": {
+      "geopolitical": 50.1,
+      "chokepoint": 46.1,
+      "supply": 37.9,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 42.2
+  },
+  {
+    "date": "2026-11-24",
+    "brent_usd": 79.24,
+    "bdti_points": 965.4,
+    "pillars": {
+      "geopolitical": 50.1,
+      "chokepoint": 45.2,
+      "supply": 37.9,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 41.9
+  },
+  {
+    "date": "2026-11-25",
+    "brent_usd": 78.94,
+    "bdti_points": 953.2,
+    "pillars": {
+      "geopolitical": 49.7,
+      "chokepoint": 44.3,
+      "supply": 38.0,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 41.6
+  },
+  {
+    "date": "2026-11-26",
+    "brent_usd": 78.89,
+    "bdti_points": 951.5,
+    "pillars": {
+      "geopolitical": 49.7,
+      "chokepoint": 44.1,
+      "supply": 38.1,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 41.6
+  },
+  {
+    "date": "2026-11-27",
+    "brent_usd": 79.43,
+    "bdti_points": 951.3,
+    "pillars": {
+      "geopolitical": 50.3,
+      "chokepoint": 44.1,
+      "supply": 37.8,
+      "demand": 39.9,
+      "weather": 25.0
+    },
+    "composite_risk_score": 41.7
+  },
+  {
+    "date": "2026-11-28",
+    "brent_usd": 80.89,
+    "bdti_points": 978.3,
+    "pillars": {
+      "geopolitical": 52.1,
+      "chokepoint": 46.3,
+      "supply": 37.1,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 42.7
+  },
+  {
+    "date": "2026-11-29",
+    "brent_usd": 80.78,
+    "bdti_points": 966.8,
+    "pillars": {
+      "geopolitical": 51.9,
+      "chokepoint": 45.3,
+      "supply": 37.1,
+      "demand": 40.1,
+      "weather": 25.0
+    },
+    "composite_risk_score": 42.3
+  }
+]
