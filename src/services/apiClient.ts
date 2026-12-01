@@ -15,9 +15,15 @@ export const apiClient = axios.create({
   },
 });
 
-// Response interceptor — surface errors cleanly
+// Response interceptor — surface errors cleanly & reject unexpected HTML
 apiClient.interceptors.response.use(
-  (res) => res,
+  (res) => {
+    const contentType = String(res.headers?.['content-type'] ?? '');
+    if (contentType.includes('text/html') || typeof res.data === 'string' && res.data.trimStart().startsWith('<!')) {
+      return Promise.reject(new Error('Unexpected HTML response from API port'));
+    }
+    return res;
+  },
   (err) => {
     console.warn('[apiClient] request failed:', err?.message ?? err);
     return Promise.reject(err);

@@ -1,5 +1,5 @@
 // ============================================================
-// LeftSidebar — Collapsible Enterprise Navigation Rail
+// LeftSidebar.tsx — 9-Workspace Ocean Intelligence Navigation
 // ============================================================
 
 import type { ComponentType } from 'react';
@@ -9,6 +9,7 @@ import {
   Anchor,
   TrendingUp,
   ShieldAlert,
+  GitBranch,
   Zap,
   Radio,
   Settings,
@@ -26,12 +27,13 @@ interface NavItem {
 const NAV_ITEMS: NavItem[] = [
   { id: 'overview', label: 'Global Overview', icon: Globe2 },
   { id: 'fleet', label: 'Fleet Intelligence', icon: Ship },
-  { id: 'chokepoints', label: 'Chokepoint Monitoring', icon: Anchor },
-  { id: 'markets', label: 'Market Analytics', icon: TrendingUp },
-  { id: 'risk', label: 'Risk Intelligence', icon: ShieldAlert },
-  { id: 'simulator', label: 'Crisis Simulator', icon: Zap },
-  { id: 'intel', label: 'Intelligence Feed', icon: Radio },
-  { id: 'settings', label: 'System Settings', icon: Settings },
+  { id: 'chokepoints', label: 'Chokepoint Intelligence', icon: Anchor },
+  { id: 'markets', label: 'Energy Markets', icon: TrendingUp },
+  { id: 'risk', label: 'Global Risk', icon: ShieldAlert },
+  { id: 'supply', label: 'Supply Chain', icon: GitBranch },
+  { id: 'simulator', label: 'Crisis Simulation', icon: Zap },
+  { id: 'intel', label: 'Intelligence Centre', icon: Radio },
+  { id: 'settings', label: 'Settings', icon: Settings },
 ];
 
 export function LeftSidebar() {
@@ -42,12 +44,12 @@ export function LeftSidebar() {
 
   return (
     <aside
-      aria-label="Primary navigation"
-      className={`shrink-0 border-r border-[#203247] bg-[#0B1220] flex flex-col justify-between transition-all duration-200 z-30 ${
-        collapsed ? 'w-12' : 'w-52'
+      aria-label="Workspace navigation"
+      className={`shrink-0 border-r border-[#223548] bg-[#070D15] flex flex-col justify-between transition-all duration-200 z-30 ${
+        collapsed ? 'w-12' : 'w-56'
       }`}
     >
-      <nav className="flex flex-col gap-0.5 p-1.5 pt-2.5">
+      <nav className="flex flex-col gap-0.5 p-1.5 pt-2.5 overflow-y-auto">
         {NAV_ITEMS.map((item) => {
           const Icon = item.icon;
           const isActive = activeSection === item.id;
@@ -59,18 +61,18 @@ export function LeftSidebar() {
               aria-current={isActive ? 'page' : undefined}
               className={`group flex items-center gap-2.5 px-2.5 py-2 rounded text-left transition-colors ${
                 isActive
-                  ? 'bg-[#101B2D] text-[#38BDF8] border border-[#203247]'
-                  : 'text-[#94A3B8] hover:text-[#E2E8F0] hover:bg-[#101B2D]/60 border border-transparent'
+                  ? 'bg-[#111E2C] text-[#38C8EC] border border-[#223548]'
+                  : 'text-[#A0B0C3] hover:text-[#F0F4F8] hover:bg-[#0C1521] border border-transparent'
               }`}
             >
               <Icon
                 size={15}
                 className={`shrink-0 ${
-                  isActive ? 'text-[#38BDF8]' : 'text-[#94A3B8] group-hover:text-[#E2E8F0]'
+                  isActive ? 'text-[#38C8EC]' : 'text-[#A0B0C3] group-hover:text-[#F0F4F8]'
                 }`}
               />
               {!collapsed && (
-                <span className="text-[11px] font-medium tracking-tight truncate">
+                <span className="text-xs font-medium tracking-tight truncate">
                   {item.label}
                 </span>
               )}
@@ -79,20 +81,13 @@ export function LeftSidebar() {
         })}
       </nav>
 
-      {/* Bottom collapse control + data disclaimer */}
-      <div className="border-t border-[#203247] p-2 flex flex-col gap-2">
-        {!collapsed && (
-          <div className="px-2 py-1.5 rounded bg-[#050A12] border border-[#203247]/70 text-[9px] font-mono text-[#94A3B8] leading-relaxed">
-            <span className="text-[#14B8A6] font-semibold">DATA NOTICE:</span>{' '}
-            Telemetry, AIS &amp; briefs are simulated for demonstration.
-          </div>
-        )}
+      <div className="border-t border-[#223548] p-2 flex flex-col gap-2">
         <button
           onClick={toggleSidebar}
           aria-label={collapsed ? 'Expand sidebar' : 'Collapse sidebar'}
-          className="flex items-center justify-center gap-1.5 py-1.5 rounded text-[10px] font-mono text-[#94A3B8] hover:text-[#E2E8F0] hover:bg-[#101B2D] transition-colors"
+          className="flex items-center justify-center gap-1.5 py-1.5 rounded text-[11px] font-mono text-[#A0B0C3] hover:text-[#F0F4F8] hover:bg-[#0C1521] transition-colors"
         >
-          {collapsed ? <ChevronRight size={13} /> : <ChevronLeft size={13} />}
+          {collapsed ? <ChevronRight size={14} /> : <ChevronLeft size={14} />}
           {!collapsed && <span>COLLAPSE</span>}
         </button>
       </div>

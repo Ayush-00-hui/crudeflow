@@ -1,12 +1,18 @@
 // ============================================================
 // useLiveTelemetry — Live telemetry via WebSocket + REST API
-// Falls back to local mock-data tick when backend is unavailable
+// Preserves CHOKEPOINT_UPDATE, VESSEL_POSITIONS, COMMODITY_TICK,
+// RISK_SCORE_UPDATE, ALERT_NEW + offline mock fallback
 // ============================================================
 
 import { useState, useEffect, useRef, useCallback } from 'react';
-import type { CommodityPrice, Vessel, Alert, TelemetrySnapshot } from '../types';
+import type {
+  CommodityPrice,
+  Vessel,
+  Chokepoint,
+  Alert,
+  TelemetrySnapshot,
+} from '../types';
 
-// Mock data (fallback)
 import { BASE_COMMODITIES } from '../data/mockCommodities';
 import { MOCK_VESSELS } from '../data/mockVessels';
 import { MOCK_CHOKEPOINTS } from '../data/mockChokepoints';
@@ -18,17 +24,14 @@ import { useWebSocket } from './useWebSocket';
 const TICK_INTERVAL_MS = 3000;
 const VESSEL_MOVE_INTERVAL_MS = 5000;
 
-// ---------------------------------------------------------------------------
-// Fallback mock logic (unchanged from Phase 1)
-// ---------------------------------------------------------------------------
-
 function tickPrice(c: CommodityPrice, scenarioBrentDelta = 0): CommodityPrice {
   const volatility = c.id === 'bdti' ? 0.004 : 0.0015;
   const drift = (Math.random() - 0.49) * c.price * volatility;
   const scenarioAdj = c.id === 'brent' ? (c.price * scenarioBrentDelta) / 100 / 20 : 0;
   const newPrice = Math.max(0.01, c.price + drift + scenarioAdj);
-  const change = newPrice - BASE_COMMODITIES.find((b) => b.id === c.id)!.price;
-  const changePct = (change / BASE_COMMODITIES.find((b) => b.id === c.id)!.price) * 100;
+  const base = BASE_COMMODITIES.find((b) => b.id === c.id)?.price ?? c.price;
+  const change = newPrice - base;
+  const changePct = (change / base) * 100;
   const newHistory = [...c.history.slice(1), newPrice];
   return {
     ...c,
@@ -66,10 +69,6 @@ function computeGlobalRisk(scenarioActive: boolean, scenarioSeverity?: string): 
   return Math.max(0, Math.min(100, base + drift));
 }
 
-// ---------------------------------------------------------------------------
-// Hook options / return type (unchanged from Phase 1)
-// ---------------------------------------------------------------------------
-
 export interface LiveTelemetryOptions {
   scenarioBrentDelta?: number;
   scenarioActive?: boolean;
@@ -77,22 +76,28 @@ export interface LiveTelemetryOptions {
 }
 
 export function useLiveTelemetry(options: LiveTelemetryOptions = {}) {
-  const [commodities, setCommodities] = useState<CommodityPrice[]>(
+  const [commodities, setCommodities] = useState<CommodityPrice[]>(() =>
     BASE_COMMODITIES.map((c) => ({ ...c }))
   );
-  const [vessels, setVessels] = useState<Vessel[]>(MOCK_VESSELS.map((v) => ({ ...v })));
-  const [alerts, setAlerts] = useState<Alert[]>(MOCK_ALERTS.map((a) => ({ ...a })));
+  const [vessels, setVessels] = useState<Vessel[]>(() =>
+    MOCK_VESSELS.map((v) => ({ ...v }))
+  );
+  const [chokepoints, setChokepoints] = useState<Chokepoint[]>(() =>
+    MOCK_CHOKEPOINTS.map((cp) => ({ ...cp }))
+  );
+  const [alerts, setAlerts] = useState<Alert[]>(() =>
+    MOCK_ALERTS.map((a) => ({ ...a }))
+  );
   const [globalRiskScore, setGlobalRiskScore] = useState(42);
   const [useLive, setUseLive] = useState(false);
+  const [lastUpdated, setLastUpdated] = useState<Date>(() => new Date());
 
   const alertIndexRef = useRef(0);
   const { scenarioBrentDelta = 0, scenarioActive = false, scenarioSeverity } = options;
 
   const { subscribe, unsubscribe } = useWebSocket();
 
-  // ---------------------------------------------------------------------------
-  // Attempt to load initial snapshot from REST
-  // ---------------------------------------------------------------------------
+  // Initial snapshot from REST
   useEffect(() => {
     apiClient
       .get<TelemetrySnapshot>('/api/v1/telemetry/snapshot')
@@ -100,38 +105,38 @@ export function useLiveTelemetry(options: LiveTelemetryOptions = {}) {
         const snap = res.data;
         if (snap.commodities?.length) setCommodities(snap.commodities);
         if (snap.vessels?.length) setVessels(snap.vessels);
+        if (snap.chokepoints?.length) setChokepoints(snap.chokepoints);
         if (snap.alerts?.length) {
           setAlerts(snap.alerts.map((a) => ({ ...a, timestamp: new Date(a.timestamp) })));
         }
         if (typeof snap.globalRiskScore === 'number') setGlobalRiskScore(snap.globalRiskScore);
         setUseLive(true);
+        setLastUpdated(new Date());
       })
       .catch(() => {
-        // Backend unavailable — stay on mock data
         setUseLive(false);
       });
   }, []);
 
-  // ---------------------------------------------------------------------------
-  // WebSocket handlers (live mode)
-  // ---------------------------------------------------------------------------
   const handleCommodityTick = useCallback(
     (payload: unknown) => {
       const data = payload as { commodities: CommodityPrice[] };
       if (data?.commodities?.length) {
-        // Apply scenario delta on top of server prices
         if (scenarioBrentDelta !== 0) {
           setCommodities(data.commodities.map((c) => tickPrice(c, scenarioBrentDelta)));
         } else {
           setCommodities(data.commodities);
         }
+        setLastUpdated(new Date());
       }
     },
     [scenarioBrentDelta]
   );
 
   const handleVesselPositions = useCallback((payload: unknown) => {
-    const data = payload as { positions: Record<string, { lat: number; lon: number; heading: number }> };
+    const data = payload as {
+      positions: Record<string, { lat: number; lon: number; heading: number }>;
+    };
     if (data?.positions) {
       setVessels((prev) =>
         prev.map((v) => {
@@ -139,6 +144,7 @@ export function useLiveTelemetry(options: LiveTelemetryOptions = {}) {
           return upd ? { ...v, ...upd } : v;
         })
       );
+      setLastUpdated(new Date());
     }
   }, []);
 
@@ -147,17 +153,23 @@ export function useLiveTelemetry(options: LiveTelemetryOptions = {}) {
     if (data?.alert) {
       const normalized = { ...data.alert, timestamp: new Date(data.alert.timestamp) };
       setAlerts((prev) => [normalized, ...prev.slice(0, 24)]);
+      setLastUpdated(new Date());
     }
   }, []);
 
-  const handleChokepointUpdate = useCallback((_payload: unknown) => {
-    // Chokepoints managed separately; no-op here unless consumer needs it
+  const handleChokepointUpdate = useCallback((payload: unknown) => {
+    const data = payload as { chokepoints?: Chokepoint[] };
+    if (data?.chokepoints?.length) {
+      setChokepoints(data.chokepoints);
+      setLastUpdated(new Date());
+    }
   }, []);
 
   const handleRiskScoreUpdate = useCallback((payload: unknown) => {
     const data = payload as { globalRiskScore: number };
     if (typeof data?.globalRiskScore === 'number') {
       setGlobalRiskScore(data.globalRiskScore);
+      setLastUpdated(new Date());
     }
   }, []);
 
@@ -186,14 +198,13 @@ export function useLiveTelemetry(options: LiveTelemetryOptions = {}) {
     handleRiskScoreUpdate,
   ]);
 
-  // ---------------------------------------------------------------------------
-  // Mock fallback loops (run only when backend unavailable)
-  // ---------------------------------------------------------------------------
+  // Offline demonstration fallback loops
   useEffect(() => {
     if (useLive) return;
     const interval = setInterval(() => {
       setCommodities((prev) => prev.map((c) => tickPrice(c, scenarioBrentDelta)));
       setGlobalRiskScore(computeGlobalRisk(scenarioActive, scenarioSeverity));
+      setLastUpdated(new Date());
     }, TICK_INTERVAL_MS);
     return () => clearInterval(interval);
   }, [useLive, scenarioBrentDelta, scenarioActive, scenarioSeverity]);
@@ -220,26 +231,13 @@ export function useLiveTelemetry(options: LiveTelemetryOptions = {}) {
     return () => clearInterval(interval);
   }, [useLive]);
 
-  // ---------------------------------------------------------------------------
-  // Scenario delta effect on globalRiskScore (live mode)
-  // ---------------------------------------------------------------------------
-  useEffect(() => {
-    if (!useLive) return;
-    setGlobalRiskScore(computeGlobalRisk(scenarioActive, scenarioSeverity));
-  }, [useLive, scenarioActive, scenarioSeverity]);
-
-  // ---------------------------------------------------------------------------
-  // Return (unchanged signature from Phase 1)
-  // ---------------------------------------------------------------------------
-  const snapshot: TelemetrySnapshot = {
+  return {
     commodities,
     vessels,
-    chokepoints: MOCK_CHOKEPOINTS,
+    chokepoints,
     alerts,
     globalRiskScore,
-    activeVesselCount: vessels.length,
-    timestamp: new Date(),
+    isLiveBackend: useLive,
+    lastUpdated,
   };
-
-  return { snapshot, commodities, vessels, alerts, globalRiskScore };
 }

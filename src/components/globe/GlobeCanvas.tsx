@@ -1,10 +1,12 @@
 // ============================================================
-// GlobeCanvas.tsx — Primary 3D Earth Viewport + 2D Fallback
+// GlobeCanvas.tsx — Primary 3D Earth Viewport + Postprocessing + 2D Fallback
 // ============================================================
 
 import { Suspense, useState } from 'react';
 import { Canvas } from '@react-three/fiber';
 import { Stars } from '@react-three/drei';
+import { EffectComposer, Bloom, ToneMapping } from '@react-three/postprocessing';
+import { ToneMappingMode } from 'postprocessing';
 import type { Chokepoint, ScenarioShock, Vessel } from '../../types';
 import { useAppStore } from '../../stores/useAppStore';
 import { EarthMesh } from './EarthMesh';
@@ -61,10 +63,9 @@ export function GlobeCanvas({
     onChokepointClick(cp);
   };
 
-  // 2D Tactical Map Mode or WebGL fallback
   if (viewMode === '2d' || webglError) {
     return (
-      <div className="relative w-full h-full bg-[#050A12]">
+      <div className="relative w-full h-full bg-[#03070D]">
         <GlobeControls />
         <MaritimeMap
           vessels={vessels}
@@ -81,7 +82,7 @@ export function GlobeCanvas({
   }
 
   return (
-    <div className="relative w-full h-full bg-[#050A12] overflow-hidden select-none">
+    <div className="relative w-full h-full bg-[#03070D] overflow-hidden select-none">
       <GlobeControls />
 
       <Canvas
@@ -95,15 +96,14 @@ export function GlobeCanvas({
           });
         }}
       >
-        <color attach="background" args={['#050A12']} />
+        <color attach="background" args={['#03070D']} />
 
-        {/* Solar & Fill Lighting */}
         <ambientLight intensity={dayNight ? 0.55 : 1.15} color="#cbd5e1" />
         <directionalLight position={[4, 2, 3]} intensity={dayNight ? 1.85 : 0.9} color="#f8fafc" />
-        <directionalLight position={[-3, -2, -3]} intensity={0.35} color="#38BDF8" />
+        <directionalLight position={[-3, -2, -3]} intensity={0.35} color="#38C8EC" />
 
         {graphicsPreset !== 'low' && (
-          <Stars radius={30} depth={25} count={900} factor={2.2} saturation={0} fade />
+          <Stars radius={30} depth={25} count={850} factor={2.1} saturation={0} fade />
         )}
 
         <Suspense fallback={null}>
@@ -126,24 +126,35 @@ export function GlobeCanvas({
         </Suspense>
 
         <CameraController />
+
+        {graphicsPreset === 'high' && (
+          <EffectComposer multisampling={0}>
+            <Bloom
+              intensity={0.32}
+              luminanceThreshold={0.78}
+              luminanceSmoothing={0.25}
+              mipmapBlur
+            />
+            <ToneMapping mode={ToneMappingMode.ACES_FILMIC} />
+          </EffectComposer>
+        )}
       </Canvas>
 
-      {/* Bottom-left Legend / Status Strip */}
-      <div className="absolute bottom-3 left-3 z-10 hidden sm:flex items-center gap-3 px-3 py-1.5 rounded bg-[#0B1220]/90 border border-[#203247] text-[10px] font-mono text-[#94A3B8] backdrop-blur-md">
+      {/* Map Legend */}
+      <div className="absolute bottom-3 left-3 z-10 hidden sm:flex items-center gap-3 px-3 py-1.5 rounded bg-[#070D15]/90 border border-[#223548] text-[11px] font-mono text-[#A0B0C3] backdrop-blur-md">
         <span className="flex items-center gap-1.5">
-          <span className="w-2 h-2 rounded-full bg-[#22C55E]" /> Normal
+          <span className="w-2 h-2 rounded-full bg-[#34D399]" /> Normal
         </span>
         <span className="flex items-center gap-1.5">
-          <span className="w-2 h-2 rounded-full bg-[#F59E0B]" /> Elevated
+          <span className="w-2 h-2 rounded-full bg-[#F6B94B]" /> Elevated
         </span>
         <span className="flex items-center gap-1.5">
-          <span className="w-2 h-2 rounded-full bg-[#EF4444]" /> Critical
+          <span className="w-2 h-2 rounded-full bg-[#F45B69]" /> Critical
         </span>
-        <span className="text-[#203247]">|</span>
-        <span>DRAG TO ORBIT · SCROLL TO ZOOM</span>
+        <span className="text-[#223548]">|</span>
+        <span className="text-[#718096]">ORBIT: DRAG · ZOOM: SCROLL</span>
       </div>
 
-      {/* Drawers */}
       <ChokepointDrawer chokepoint={selectedChokepoint} onClose={onCloseChokepoint} />
       <VesselDrawer vessel={selectedVessel} onClose={onCloseVessel} />
     </div>
